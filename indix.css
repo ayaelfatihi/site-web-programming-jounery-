@@ -1,0 +1,353 @@
+ body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            color: #2d3748;
+            line-height: 1.6;
+        }
+
+        header {
+            position: fixed; /* Le header reste fixe */
+            height: 70px;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: linear-gradient(135deg, #4a5568, #2d3748);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Ombre douce */
+            z-index: 1000;
+            border-bottom: 4px solid #e53e3e;/* Petite bordure rouge*/
+        }
+
+        .mysiteweb {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);/* Légère ombre sur le texte */
+        }
+
+        /*BUNNY ANIMATION*/
+        .bunny {
+            position: relative;
+            width: 140px;
+            height: 180px;
+            margin-bottom: 30px;
+            animation: hop 3s ease-in-out infinite;
+        }
+         /* face details */
+        .ear {
+            width: 35px;
+            height: 90px;
+            background: #ffffff;
+            border-radius: 50px;
+            position: absolute;
+            top: 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+          /* Position des oreilles */
+        .ear.left { left: 20px; }
+        .ear.right { right: 20px; }
+
+         /* Intérieur rose des oreilles */
+        .ear::after {
+            content: "";
+            width: 18px;
+            height: 70px;
+            background: #e53e3e;
+            border-radius: 40px;
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%); /* Centre l'intérieur */
+        }
+
+        .face {
+            width: 140px;
+            height: 120px;
+            background: #ffffff;
+            border-radius: 60px;
+            position: absolute;
+            bottom: 0;
+            display: flex; /* Permet de centrer les yeux */
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .eyes {
+            display: flex;
+            gap: 40px; /* Espace entre les yeux */
+        }
+
+        .eye {
+            width: 15px;
+            height: 15px;
+            background: #2d3748;
+            border-radius: 50%;
+            animation: blink 4s infinite; /* Animation de clignement */
+        }
+
+        .nose {
+            width: 14px;
+            height: 10px;
+            background: #e53e3e;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 45px;
+        }
+
+        .mouth {
+            width: 30px;
+            height: 20px;
+            border-bottom: 3px solid #2d3748;
+            border-radius: 0 0 20px 20px;
+            position: absolute;
+            bottom: 30px;
+        }
+        /* Animation du saut du lapin */
+        @keyframes hop {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-15px) rotate(-5deg); }
+            75% { transform: translateY(-8px) rotate(5deg); }
+        }
+       /* Animation du clignement des yeux */
+        @keyframes blink {
+            0%, 90%, 100% { transform: scaleY(1); }
+            95% { transform: scaleY(0.1); }
+        }
+
+        .content {
+            width: 100%;
+            height: 90vh;
+            background: linear-gradient(135deg, #A8C686, #8AAE5C); /* Dégradé vert naturel */
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding-top: 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden; /* Cache les éléments décoratifs */
+        }
+
+        .content::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="white" opacity="0.3"/><circle cx="60" cy="40" r="1.5" fill="white" opacity="0.3"/><circle cx="80" cy="70" r="1" fill="white" opacity="0.3"/><circle cx="40" cy="80" r="2" fill="white" opacity="0.3"/></svg>');/* Petits points flottants */
+            animation: float 20s infinite linear;
+        }
+   /* Animation de déplacement des points */
+        @keyframes float {
+            0% { transform: translateY(0) translateX(0); }
+            100% { transform: translateY(-100px) translateX(50px); }
+        }
+
+        .content h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .content p {
+            font-size: 20px;
+            max-width: 600px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        .course {
+            text-align: center;
+            margin: 60px 0 30px;
+            font-size: 36px;
+            color: #2d3748;
+            border-bottom: 3px solid #e53e3e;
+            padding-bottom: 15px;
+            display: inline-block;
+            margin-left: 50%;
+            transform: translateX(-50%); /* Centre le titre */
+        }
+
+        .modules {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive automatique */
+            gap: 25px;
+            padding: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+     /* Cartes des modules et livres */
+        .card, .book {
+            background: linear-gradient(135deg, #ffffff, #f7fafc);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: all 0.3s ease;/* Animation du hover */
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+            height: fit-content;
+        }
+
+        .card::before, .book::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(135deg, #e53e3e, #dd6b20);
+        }
+
+        .card:hover, .book:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 25px rgba(229, 62, 62, 0.2);
+            border-color: #e53e3e;
+        }
+
+        .card img, .book img {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            border: 3px solid #e53e3e;
+            box-shadow: 0 4px 8px rgba(229, 62, 62, 0.3);
+        }
+
+        .book img {
+            width: 80px;
+            height: 120px;
+            border-radius: 8px;
+        }
+
+        .card h2, .book h2 {
+            color: #2d3748;
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        .card p, .book p {
+            font-size: 14px;
+            color: #718096;
+            line-height: 1.5;
+            margin-bottom: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 24px;
+            background: linear-gradient(135deg, #e53e3e, #dd6b20);
+            color: white;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            box-shadow: 0 4px 8px rgba(229, 62, 62, 0.3);
+            font-size: 14px;
+        }
+       /* Effet bouton au survol */
+        .btn:hover {
+            background: transparent;
+            color: #e53e3e;
+            border-color: #e53e3e;
+            transform: scale(1.05);
+        }
+      /* Liens internes dans les cartes */
+        .card a:not(.btn), .book a:not(.btn) {
+            color: #e53e3e;
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 2px solid transparent; /* Bordure invisible au départ */
+            transition: all 0.3s ease; /* Animation douce */
+            font-size: 14px;
+        }
+
+        .book a:not(.btn):hover {
+            border-bottom-color: #e53e3e;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, #4a5568, #2d3748);
+            color: #f7fafc;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            border-top: 4px solid #e53e3e;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 16px;
+        }
+     /* RESPONSIVE MOBILE */
+        @media (max-width: 768px) {
+            .content h1 {
+                font-size: 36px;
+            }
+            
+            .content p {
+                font-size: 18px;
+            }
+            
+            .course {
+                font-size: 28px;
+            }
+            
+            .modules {
+                grid-template-columns: 1fr;
+                padding: 20px;
+                gap: 20px;
+            }
+            
+            nav {
+                gap: 10px;
+            }
+            
+            nav a {
+                padding: 6px 12px;
+                font-size: 14px;
+            }
+            
+            .card, .book {
+                padding: 20px;
+            }
+        }
+        /* Styles pour petits écrans (smartphones < 480px) */
+        @media (max-width: 480px) {
+            .modules {
+                grid-template-columns: 1fr;
+                padding: 15px;
+                gap: 15px;
+            }
+            
+            .card, .book {
+                padding: 18px;
+            }
+            
+            .card img, .book img {
+                width: 70px;
+                height: 70px;
+            }
+            
+            .book img {
+                width: 65px;
+                height: 100px;
+            }
+        }
+        .GitHub a{
+          text-decoration: none;
+          margin-right: 50px; /* Ajouter un espace à droite du lien */
+        }
+        

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="htmlcours.css">
+<title>HTML Tutorial</title>
+</head>
+<body>
+
+<header class="topbar">
+   <div class="site-name"> <span id="menu-icon" class="menu">☰</span>
+        HTML Tutorial
+    </div>
+    <a href="index.html" class="home-btn">🏠 Back to Burrow</a>
+</header>
+
+<!-- Hidden radio buttons to control sections -->
+<input type="radio" name="section" id="intro" checked>
+<input type="radio" name="section" id="elements">
+<input type="radio" name="section" id="attributes">
+<input type="radio" name="section" id="headings">
+<input type="radio" name="section" id="paragraphs">
+<input type="radio" name="section" id="comments">
+<input type="radio" name="section" id="links">
+<input type="radio" name="section" id="images">
+<input type="radio" name="section" id="tables">
+<input type="radio" name="section" id="lists">
+<input type="radio" name="section" id="forms">
+<input type="radio" name="section" id="divs">
+<input type="radio" name="section" id="semantic">
+<input type="radio" name="section" id="media">
+<input type="radio" name="section" id="css-basics">
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+    <nav>
+        <ol class="toc">
+            <li><label for="intro" class="toc-link"><span class="rabbit-emoji">🐇</span>1. Introduction</label></li>
+            <li><label for="elements" class="toc-link"><span class="rabbit-emoji">📝</span>2. HTML Elements</label></li>
+            <li><label for="attributes" class="toc-link"><span class="rabbit-emoji">🎯</span>3. HTML Attributes</label></li>
+            <li><label for="headings" class="toc-link"><span class="rabbit-emoji">🎪</span>4. HTML Headings</label></li>
+            <li><label for="paragraphs" class="toc-link"><span class="rabbit-emoji">📦</span>5. HTML Paragraphs</label></li>
+            <li><label for="comments" class="toc-link"><span class="rabbit-emoji">🎁</span>6. HTML Comments</label></li>
+            <li><label for="links" class="toc-link"><span class="rabbit-emoji">🗂️</span>7. HTML Links</label></li>
+            <li><label for="images" class="toc-link"><span class="rabbit-emoji">🎭</span>8. HTML Images</label></li>
+            <li><label for="tables" class="toc-link"><span class="rabbit-emoji">🔄</span>9. HTML Tables</label></li>
+            <li><label for="lists" class="toc-link"><span class="rabbit-emoji">⚡</span>10. HTML Lists</label></li>
+            <li><label for="forms" class="toc-link"><span class="rabbit-emoji">📁</span>11. HTML Forms</label></li>
+            <li><label for="divs" class="toc-link"><span class="rabbit-emoji">🏗️</span>12. HTML Div & Span</label></li>
+            <li><label for="semantic" class="toc-link"><span class="rabbit-emoji">🧩</span>13. Semantic HTML</label></li>
+            <li><label for="media" class="toc-link"><span class="rabbit-emoji">🚨</span>14. HTML Media</label></li>
+            <li><label for="css-basics" class="toc-link"><span class="rabbit-emoji">📜</span>15. CSS Basics</label></li>
+        </ol>
+    </nav>
+</aside>
+
+<!-- Main Content -->
+<main class="container">
+     <div class="GitHub">
+       <a href="https://github.com/ayaelfatihi">
+    <img src="https://simpleicons.org/icons/github.svg" width="30" height="30"  alt="GitHub">
+</a>
+</div>
+    <section class="lesson-section section-intro">
+        <h1>🐇 1. Introduction</h1>
+        
+        <p>HTML (HyperText Markup Language) is the standard language for creating web pages. It describes the structure of a web page and consists of a series of elements that tell the browser how to display content.</p>
+        
+        <h2>With HTML, you can create:</h2>
+        <ul>
+            <li>Titles and paragraphs</li>
+            <li>Images and videos</li>
+            <li>Buttons and links</li>
+            <li>Tables, forms, lists</li>
+            <li>Layouts for full websites</li>
+        </ul>
+        
+        <h2>Example Code</h2>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello!&lt;/h1&gt;
+    &lt;p&gt;This is my first web page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        
+        <h3>Example Explained</h3>
+        <ul>
+            <li>The <code>&lt;!DOCTYPE html&gt;</code> declaration defines that this document is an HTML5 document</li>
+            <li>The <code>&lt;html&gt;</code> element is the root element of an HTML page</li>
+            <li>The <code>&lt;head&gt;</code> element contains meta information about the HTML page</li>
+            <li>The <code>&lt;title&gt;</code> element specifies a title for the HTML page</li>
+            <li>The <code>&lt;body&gt;</code> element defines the document's body and contains all visible content</li>
+            <li>The <code>&lt;h1&gt;</code> element defines a large heading</li>
+            <li>The <code>&lt;p&gt;</code> element defines a paragraph</li>
+        </ul>
+       <div class="wisdom">
+            <strong>Bunny Wisdom:</strong>Think of HTML as the skeleton of a website. Without it, there is no structure
+                </div>
+    </section>
+
+    <section class="lesson-section section-elements">
+        <h1>🚀 2. HTML Elements</h1>
+        <p>HTML elements are the building blocks of web pages. They are made up of tags that tell the browser how to display content.</p>
+
+        <h2>Basic Structure of an Element</h2>
+        <p>Most elements follow this pattern:</p>
+        <pre><code>&lt;tagname&gt;Content here&lt;/tagname&gt;</code></pre>
+        <p>For example, a paragraph element: <code>&lt;p&gt;This is text.&lt;/p&gt;</code></p>
+
+        <h2>Common HTML Elements</h2>
+        <ul>
+            <li><strong>Headings</strong>: <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> for titles</li>
+            <li><strong>Paragraphs</strong>: <code>&lt;p&gt;</code> for blocks of text</li>
+            <li><strong>Links</strong>: <code>&lt;a href="url"&gt;</code> to create clickable links</li>
+            <li><strong>Images</strong>: <code>&lt;img src="image.jpg" alt="Description"&gt;</code></li>
+        </ul>
+    </section>
+
+    <section class="lesson-section section-attributes">
+        <h1>📝3. HTML Attributes</h1>
+        <p>HTML attributes give extra information about elements. They go inside the opening tag and help control how the element behaves or looks.</p>
+        
+        <h2>How Attributes Work</h2>
+        <p>Attributes are written as <code>name="value"</code> pairs:</p>
+        <pre><code>&lt;element attribute="value"&gt;Content&lt;/element&gt;</code></pre>
+        <p>Example: <code>&lt;a href="https://example.com"&gt;Click here&lt;/a&gt;</code></p>
+
+        <h2>Common HTML Attributes</h2>
+        <ul>
+            <li><strong>src</strong>: Used in <code>&lt;img&gt;</code> to point to the image file</li>
+            <li><strong>alt</strong>: Describes an image for accessibility</li>
+            <li><strong>class</strong> and <strong>id</strong>: For styling or JavaScript</li>
+        </ul>
+    </section>
+
+    <section class="lesson-section section-headings">
+        <h1>🎯4. HTML Headings</h1>
+        <p>HTML headings are used to define titles and subtitles on a web page. They range from <code>&lt;h1&gt;</code> (most important) to <code>&lt;h6&gt;</code> (least important).</p>
+
+        <h2>Heading Levels</h2>
+        <ul>
+            <li><code>&lt;h1&gt;</code>: Main page title (use only one per page)</li>
+            <li><code>&lt;h2&gt;</code>: Section headings</li>
+            <li><code>&lt;h3&gt;</code>: Subsection headings</li>
+            <li><code>&lt;h4&gt;</code> to <code>&lt;h6&gt;</code>: Smaller headings</li>
+        </ul>
+
+        <h2>Examples</h2>
+        <pre><code>&lt;h1&gt;My Website&lt;/h1&gt;
+&lt;h2&gt;About Us&lt;/h2&gt;
+&lt;p&gt;This is a paragraph under the h2.&lt;/p&gt;
+&lt;h3&gt;Our Team&lt;/h3&gt;
+&lt;p&gt;Details about the team.&lt;/p&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-paragraphs">
+        <h1> 🎪5. HTML Paragraphs</h1>
+        <p>HTML paragraphs are used to display blocks of text on a web page. The <code>&lt;p&gt;</code> tag wraps text into readable sections.</p>
+
+        <h2>Basic Usage</h2>
+        <pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;p&gt;This is another paragraph.&lt;/p&gt;</code></pre>
+
+        <h2>Examples</h2>
+        <pre><code>&lt;h1&gt;My Story&lt;/h1&gt;
+&lt;p&gt;This is the first paragraph. It tells part of the story.&lt;/p&gt;
+&lt;p&gt;This is the second paragraph. It continues the tale.&lt;/p&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-comments">
+        <h1> 📜 6. HTML Comments</h1>
+        <p>HTML comments are notes in your code that the browser doesn't display. They're useful for explaining code or temporarily hiding parts.</p>
+
+        <h2>How Comments Work</h2>
+        <p>Comments start with <code>&lt;!--</code> and end with <code>--&gt;</code>:</p>
+        <pre><code>&lt;!-- This is a comment --&gt;
+&lt;!-- 
+This is a multi-line
+comment 
+--&gt;</code></pre>
+
+        <h2>Examples</h2>
+        <pre><code>&lt;!-- Header section starts here --&gt;
+&lt;h1&gt;Welcome&lt;/h1&gt;
+&lt;!-- TODO: Add navigation menu --&gt;
+&lt;p&gt;This is visible text.&lt;/p&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-links">
+        <h1>📦7. HTML Links</h1>
+        <p>HTML links (hyperlinks) let users click to jump to another page, section, or file.</p>
+
+        <h2>Basic Usage</h2>
+        <pre><code>&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;
+&lt;a href="page.html"&gt;Go to Page&lt;/a&gt;
+&lt;a href="mailto:email@example.com"&gt;Send Email&lt;/a&gt;</code></pre>
+
+        <h2>Examples</h2>
+        <pre><code>&lt;p&gt;Check out &lt;a href="https://www.google.com"&gt;Google&lt;/a&gt; for searches.&lt;/p&gt;
+&lt;p&gt;Read more on our &lt;a href="about.html"&gt;About Page&lt;/a&gt;.&lt;/p&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-images">
+        <h1>🎁8. HTML Images</h1>
+        <p>HTML images display pictures, logos, or graphics on your page using the <code>&lt;img&gt;</code> tag.</p>
+
+        <h2>Basic Usage</h2>
+        <pre><code>&lt;img src="photo.jpg" alt="A sunny day"&gt;
+&lt;img src="logo.png" alt="Company logo" width="200"&gt;
+&lt;img src="icon.gif" alt="Help icon" title="Click for help"&gt;</code></pre>
+
+        <h2>Examples</h2>
+        <pre><code>&lt;p&gt;Here's a picture:&lt;/p&gt;
+&lt;img src="example.jpg" alt="Example image" width="300"&gt;
+&lt;p&gt;And a logo:&lt;/p&gt;
+&lt;img src="logo.png" alt="Site logo" height="50"&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-tables">
+        <h1>🗂️9. HTML Tables</h1>
+        <p>HTML tables organize data in rows and columns for structured information.</p>
+
+        <h2>Basic Structure</h2>
+        <pre><code>&lt;table border="1"&gt;
+&lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-lists">
+        <h1>🎭10. HTML Lists</h1>
+        <p>HTML lists display items in an organized format.</p>
+
+        <h2>List Types</h2>
+        <pre><code>&lt;!-- Unordered List --&gt;
+&lt;ul&gt;
+&lt;li&gt;Apples&lt;/li&gt;
+&lt;li&gt;Bananas&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Ordered List --&gt;
+&lt;ol&gt;
+&lt;li&gt;First item&lt;/li&gt;
+&lt;li&gt;Second item&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-forms">
+        <h1>11. HTML Forms</h1>
+        <p>HTML forms are used to collect user input like text, selections, and file uploads.</p>
+        
+        <h2>Basic Form Structure</h2>
+        <pre><code>&lt;form action="/submit" method="post"&gt;
+&lt;label for="name"&gt;Name:&lt;/label&gt;
+&lt;input type="text" id="name" name="name"&gt;
+
+&lt;label for="email"&gt;Email:&lt;/label&gt;
+&lt;input type="email" id="email" name="email"&gt;
+
+&lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+
+        <h2>Common Form Elements</h2>
+        <ul>
+            <li><code>&lt;input&gt;</code> - Text fields, checkboxes, radio buttons</li>
+            <li><code>&lt;textarea&gt;</code> - Multi-line text input</li>
+            <li><code>&lt;select&gt;</code> - Dropdown menus</li>
+            <li><code>&lt;button&gt;</code> - Clickable buttons</li>
+            <li><code>&lt;label&gt;</code> - Labels for form controls</li>
+        </ul>
+    </section>
+
+    <section class="lesson-section section-divs">
+        <h1>🧩12. HTML Div & Span</h1>
+        <p><code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> are container elements used for grouping and styling.</p>
+        
+        <h2>Div Element</h2>
+        <p>Block-level container for grouping elements:</p>
+        <pre><code>&lt;div class="header"&gt;
+&lt;h1&gt;Website Title&lt;/h1&gt;
+&lt;nav&gt;...&lt;/nav&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Span Element</h2>
+        <p>Inline container for styling parts of text:</p>
+        <pre><code>&lt;p&gt;This is &lt;span class="highlight"&gt;important&lt;/span&gt; text.&lt;/p&gt;</code></pre>
+
+        <h2>When to Use Each</h2>
+        <ul>
+            <li>Use <code>&lt;div&gt;</code> for layout and block-level grouping</li>
+            <li>Use <code>&lt;span&gt;</code> for inline text styling</li>
+        </ul>
+    </section>
+
+    <section class="lesson-section section-semantic">
+        <h1>🚨13. Semantic HTML</h1>
+        <p>Semantic HTML uses meaningful tags that describe their content, improving accessibility and SEO.</p>
+        
+        <h2>Common Semantic Tags</h2>
+        <pre><code>&lt;header&gt;Website header&lt;/header&gt;
+&lt;nav&gt;Navigation menu&lt;/nav&gt;
+&lt;main&gt;Main content&lt;/main&gt;
+&lt;article&gt;Independent content&lt;/article&gt;
+&lt;section&gt;Thematic grouping&lt;/section&gt;
+&lt;aside&gt;Sidebar content&lt;/aside&gt;
+&lt;footer&gt;Website footer&lt;/footer&gt;</code></pre>
+
+        <h2>Benefits</h2>
+        <ul>
+            <li>Better accessibility for screen readers</li>
+            <li>Improved SEO (Search Engine Optimization)</li>
+            <li>Cleaner, more readable code</li>
+            <li>Easier maintenance</li>
+        </ul>
+    </section>
+
+    <section class="lesson-section section-media">
+        <h1>🛡️14. HTML Media</h1>
+        <p>HTML provides tags for embedding audio, video, and other media content.</p>
+        
+        <h2>Audio Element</h2>
+        <pre><code>&lt;audio controls&gt;
+&lt;source src="audio.mp3" type="audio/mpeg"&gt;
+Your browser does not support the audio element.
+&lt;/audio&gt;</code></pre>
+
+        <h2>Video Element</h2>
+        <pre><code>&lt;video width="320" height="240" controls&gt;
+&lt;source src="movie.mp4" type="video/mp4"&gt;
+Your browser does not support the video tag.
+&lt;/video&gt;</code></pre>
+
+        <h2>Embedding Content</h2>
+        <pre><code>&lt;iframe src="https://www.youtube.com/embed/VIDEO_ID"&gt;&lt;/iframe&gt;
+&lt;embed src="file.pdf" width="500" height="375"&gt;</code></pre>
+    </section>
+
+    <section class="lesson-section section-css-basics">
+        <h1>🏗️15. CSS Basics</h1>
+        <p>CSS (Cascading Style Sheets) is used to style and layout web pages.</p>
+        
+        <h2>Adding CSS to HTML</h2>
+        <pre><code>&lt;!-- Internal CSS --&gt;
+&lt;style&gt;
+body { background-color: lightblue; }
+h1 { color: white; }
+&lt;/style&gt;
+
+&lt;!-- External CSS --&gt;
+&lt;link rel="stylesheet" href="styles.css"&gt;
+
+&lt;!-- Inline CSS --&gt;
+&lt;p style="color: red;"&gt;This is red text.&lt;/p&gt;</code></pre>
+
+        <h2>Basic CSS Syntax</h2>
+        <pre><code>selector {
+    property: value;
+    property: value;
+}
+
+/* Example */
+p {
+    color: blue;
+    font-size: 16px;
+    margin: 10px;
+}</code></pre>
+
+        <h2>Common CSS Properties</h2>
+        <ul>
+            <li><code>color</code> - Text color</li>
+            <li><code>background-color</code> - Background color</li>
+            <li><code>font-size</code> - Text size</li>
+            <li><code>margin</code> - Outer spacing</li>
+            <li><code>padding</code> - Inner spacing</li>
+            <li><code>border</code> - Element borders</li>
+        </ul>
+    </section>
+</main>
+<script>
+// Get the hamburger menu and sidebar
+const menuIcon = document.getElementById('menu-icon');
+const sidebar = document.getElementById('sidebar');
+
+// When hamburger is clicked, toggle (show/hide) sidebar
+menuIcon.addEventListener('click', function() {
+    sidebar.classList.toggle('active');
+});
+
+// When clicking on any menu item, close sidebar on mobile
+document.querySelectorAll('.toc-link').forEach(item => {
+    item.addEventListener('click', function() {
+        if (window.innerWidth < 1025) { // If screen is mobile size
+            sidebar.classList.remove('active');
+        }
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="pythoncour.css">
+<title>🐰 Python Tutorial</title>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="site-name">
+        <!-- Menu Icon -->
+        <span id="menu-icon" class="menu">☰</span>Python Tutorial
+         
+    </div>
+    <a href="index.html" class="home-btn">🏠 Back to Burrow</a>
+</header>
+
+<!-- Hidden radio buttons to control sections -->
+<input type="radio" name="section" id="intro" checked>
+<input type="radio" name="section" id="syntax">
+<input type="radio" name="section" id="variables">
+<input type="radio" name="section" id="datatypes">
+<input type="radio" name="section" id="strings">
+<input type="radio" name="section" id="lists">
+<input type="radio" name="section" id="tuples">
+<input type="radio" name="section" id="dictionaries">
+<input type="radio" name="section" id="conditionals">
+<input type="radio" name="section" id="loops">
+<input type="radio" name="section" id="functions">
+<input type="radio" name="section" id="files">
+<input type="radio" name="section" id="oop">
+<input type="radio" name="section" id="modules">
+<input type="radio" name="section" id="exceptions">
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+    <nav>
+        <ol class="toc">
+            <li><label for="intro" class="toc-link"><span class="rabbit-emoji">🐇</span>1. Python Introduction</label></li>
+            <li><label for="syntax" class="toc-link"><span class="rabbit-emoji">📝</span>2. Python Syntax</label></li>
+            <li><label for="variables" class="toc-link"><span class="rabbit-emoji">🎯</span>3. Variables</label></li>
+            <li><label for="datatypes" class="toc-link"><span class="rabbit-emoji">🎪</span>4. Data Types</label></li>
+            <li><label for="strings" class="toc-link"><span class="rabbit-emoji">📜</span>5. Strings</label></li>
+            <li><label for="lists" class="toc-link"><span class="rabbit-emoji">📦</span>6. Lists</label></li>
+            <li><label for="tuples" class="toc-link"><span class="rabbit-emoji">🎁</span>7. Tuples</label></li>
+            <li><label for="dictionaries" class="toc-link"><span class="rabbit-emoji">🗂️</span>8. Dictionaries</label></li>
+            <li><label for="conditionals" class="toc-link"><span class="rabbit-emoji">🎭</span>9. Conditionals</label></li>
+            <li><label for="loops" class="toc-link"><span class="rabbit-emoji">🔄</span>10. Loops</label></li>
+            <li><label for="functions" class="toc-link"><span class="rabbit-emoji">⚡</span>11. Functions</label></li>
+            <li><label for="files" class="toc-link"><span class="rabbit-emoji">📁</span>12. File Handling</label></li>
+            <li><label for="oop" class="toc-link"><span class="rabbit-emoji">🏗️</span>13. OOP</label></li>
+            <li><label for="modules" class="toc-link"><span class="rabbit-emoji">🧩</span>14. Modules</label></li>
+            <li><label for="exceptions" class="toc-link"><span class="rabbit-emoji">🚨</span>15. Exception Handling</label></li>
+        </ol>
+    </nav>
+</aside>
+
+<!-- Main Content -->
+<main class="container">
+    <div class="GitHub">
+       <a href="https://github.com/ayaelfatihi">
+    <img src="https://simpleicons.org/icons/github.svg" width="28" height="28"  alt="GitHub">
+</a>
+</div>
+    <!-- Section 1: Introduction -->
+    <section class="lesson-section section-intro">
+       
+        <h1>🐇 1. Python Introduction</h1> 
+        <p>Python is like having a super-smart rabbit friend who helps you talk to computers! Created by Guido van Rossum, it's powerful yet surprisingly easy to learn.</p>
+    
+        <h2>🚀 Why Choose Python?</h2>
+        <ul>
+            <li><strong>Beginner-Friendly</strong> <span class="badge">EASY</span> - Gentle learning curve</li>
+            <li><strong>Versatile</strong> <span class="badge">POWER</span> - Web, data science, AI, automation</li>
+            <li><strong>Strong Community</strong> <span class="badge">TEAM</span> - Help is always available</li>
+            <li><strong>Cross-Platform</strong> <span class="badge">ANYWHERE</span> - Works on all operating systems</li>
+        </ul>
+
+        <h2>🎩 Your First Python Spell</h2>
+        <div class="code-label">CODE</div>
+        <pre><code># Your first Python program
+print("Hello, World! 🐰")
+print("Ready to hop into coding!")
+</code></pre>
+
+        <div class="output">
+Hello, World! 🐰<br>
+Ready to hop into coding!
+        </div>
+
+        <div class="example">
+            <h3>🎯 Try This!</h3>
+            <p>Modify the message above and see what happens. Experimentation is key to learning!</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Syntax -->
+    <section class="lesson-section section-syntax">
+        <h1>📝 2. Python Syntax</h1>
+        <p>Python's syntax is clean and readable - it's like having a well-organized rabbit burrow where everything has its place!</p>
+        <h2>🏗️ Code Structure Example</h2>
+        <div class="code-label">STRUCTURED CODE</div>
+        <pre><code># Proper indentation is crucial
+if 5 > 2:
+    print("Five is greater than two!")
+    print("This is inside the if block")
+    # Everything aligned = happy code!
+
+print("This is outside the if block")
+
+# Bad indentation would cause errors!
+</code></pre>
+
+        <div class="output">
+Five is greater than two!<br>
+This is inside the if block<br>
+This is outside the if block
+        </div>
+
+        <h2>📦 Variable Assignment</h2>
+        <div class="code-label">VARIABLES</div>
+        <pre><code># Storing data in variables
+username = "CodeBunny"
+user_age = 3
+coding_skills = 8.5
+is_learning = True
+
+# Using the variables
+print(f"Welcome {username}!")
+print(f"Skills level: {coding_skills}/10")
+print(f"Currently learning: {is_learning}")
+</code></pre>
+
+        <div class="output">
+Welcome CodeBunny!<br>
+Skills level: 8.5/10<br>
+Currently learning: True
+        </div>
+         <div class="rabbit-tip">
+            <strong>Key Rule:</strong> Indentation matters! Python uses whitespace to structure code.
+        </div>
+    </section>
+
+    <!-- Section 3: Variables -->
+    <section class="lesson-section section-variables">
+        <h1>🎯 3. Variables - Data Containers</h1>
+        <p>Variables are like labeled boxes where you store your data. Give them clear names and they'll serve you well!</p>
+        <h2>🏷️ Proper Naming Convention</h2>
+        <div class="code-label">GOOD VS BAD NAMES</div>
+        <pre><code># ✅ Good variable names
+student_count = 25
+user_name = "alice"
+is_logged_in = True
+max_speed = 120.5
+
+# ❌ Avoid these naming patterns
+# sc = 25          # Too cryptic
+# un = "alice"     # Unclear abbreviation
+# x = True         # Meaningless
+# var1 = 120.5     # Generic
+</code></pre>
+
+        <h2>🔍 Type Inspection</h2>
+        <div class="code-label">TYPE CHECKING</div>
+        <pre><code># Checking variable types
+items = ["carrot", "lettuce", "cabbage"]
+score = 95
+temperature = 23.7
+is_weekend = False
+
+print("Data Type Analysis:")
+print(f"items is: {type(items)}")
+print(f"score is: {type(score)}")
+print(f"temperature is: {type(temperature)}")
+print(f"is_weekend is: {type(is_weekend)}")
+</code></pre>
+
+        <div class="output">
+Data Type Analysis:<br>
+items is: &lt;class 'list'&gt;<br>
+score is: &lt;class 'int'&gt;<br>
+temperature is: &lt;class 'float'&gt;<br>
+is_weekend is: &lt;class 'bool'&gt;
+        </div>
+         
+        <div class="rabbit-tip">
+            <strong>Naming Tip:</strong> Use descriptive names like `user_count` instead of vague ones like `x` or `temp`.
+        </div>
+    </section>
+
+    <!-- Section 4: Data Types -->
+    <section class="lesson-section section-datatypes">
+        <h1>🎪 4. Data Types - Your Toolkit</h1>
+        <p>Python offers various data types - each designed for specific tasks. Choose the right tool for the job!</p>
+
+        <h2>🛠️ Common Data Types</h2>
+        <div class="code-label">DATA TYPE EXAMPLES</div>
+        <pre><code># Strings for text
+message = "Learning Python is fun! 🐰"
+filename = "data.txt"
+
+# Numbers for calculations
+items_count = 42
+price = 19.99
+distance = 150.75
+
+# Booleans for decisions
+has_access = True
+is_complete = False
+
+# Collections
+colors = ["red", "green", "blue"]           # List
+coordinates = (40.7128, -74.0060)          # Tuple
+user_info = {"name": "Bob", "age": 30}     # Dictionary
+
+print("Data types in action:")
+print(f"Colors: {colors}")
+print(f"Coordinates: {coordinates}")
+print(f"User info: {user_info}")
+</code></pre>
+
+        <div class="output">
+Data types in action:<br>
+Colors: ['red', 'green', 'blue']<br>
+Coordinates: (40.7128, -74.006)<br>
+User info: {'name': 'Bob', 'age': 30}
+        </div>
+
+        <div class="rabbit-tip">
+            <strong>Pro Tip:</strong> Lists are mutable (can change), tuples are immutable (fixed once created).
+        </div>
+    </section>
+
+    <!-- Section 5: Strings -->
+    <section class="lesson-section section-strings">
+        <h1>📜 5. Strings - Text Manipulation</h1>
+        <p>Strings handle all your text needs - from simple messages to complex text processing!</p>
+
+        <h2>🔤 String Operations</h2>
+        <div class="code-label">STRING MANIPULATION</div>
+        <pre><code># Basic string operations
+greeting = "Hello"
+name = "Python Bunny"
+full_greeting = greeting + " " + name + "! 🐇"
+
+# String methods
+text = "  Python Programming  "
+clean_text = text.strip()
+upper_text = clean_text.upper()
+replaced_text = clean_text.replace("Programming", "Coding")
+
+print("String Operations:")
+print(f"Full: {full_greeting}")
+print(f"Clean: '{clean_text}'")
+print(f"Upper: {upper_text}")
+print(f"Replaced: {replaced_text}")
+
+# String slicing
+message = "HelloWorld"
+print(f"First 5: {message[:5]}")
+print(f"Last 5: {message[5:]}")
+</code></pre>
+
+        <div class="output">
+String Operations:<br>
+Full: Hello Python Bunny! 🐇<br>
+Clean: 'Python Programming'<br>
+Upper: PYTHON PROGRAMMING<br>
+Replaced: Python Coding<br>
+First 5: Hello<br>
+Last 5: World
+        </div>
+    </section>
+
+    <!-- Section 6: Lists -->
+    <section class="lesson-section section-lists">
+        <h1>📦 6. Lists - Flexible Collections</h1>
+        <p>Lists are your go-to for ordered, changeable collections. Think of them as expandable storage boxes!</p>
+        <h2>🔄 List Operations</h2>
+        <div class="code-label">LIST MANIPULATION</div>
+        <pre><code># Creating and modifying lists
+inventory = ["carrot", "lettuce", "cabbage"]
+print("Initial:", inventory)
+
+# Adding items
+inventory.append("broccoli")
+inventory.insert(1, "spinach")
+print("After adding:", inventory)
+
+# Removing items
+removed = inventory.pop(2)  # Remove by index
+inventory.remove("lettuce") # Remove by value
+print("After removal:", inventory)
+print(f"Removed item: {removed}")
+
+# List operations
+numbers = [1, 2, 3]
+more_numbers = [4, 5, 6]
+combined = numbers + more_numbers
+repeated = numbers * 2
+
+print("Combined:", combined)
+print("Repeated:", repeated)
+</code></pre>
+
+        <div class="output">
+Initial: ['carrot', 'lettuce', 'cabbage']<br>
+After adding: ['carrot', 'spinach', 'lettuce', 'cabbage', 'broccoli']<br>
+After removal: ['carrot', 'spinach', 'broccoli']<br>
+Removed item: lettuce<br>
+Combined: [1, 2, 3, 4, 5, 6]<br>
+Repeated: [1, 2, 3, 1, 2, 3]
+        </div>
+
+        <h2>🎯 List Comprehensions</h2>
+        <div class="code-label">ADVANCED LISTS</div>
+        <pre><code># Traditional approach
+squares = []
+for x in range(1, 6):
+    squares.append(x ** 2)
+
+# List comprehension (more Pythonic!)
+squares_comp = [x ** 2 for x in range(1, 6)]
+even_squares = [x ** 2 for x in range(1, 11) if x % 2 == 0]
+
+print("Squares:", squares)
+print("Squares (comprehension):", squares_comp)
+print("Even squares:", even_squares)
+</code></pre>
+
+        <div class="output">
+Squares: [1, 4, 9, 16, 25]<br>
+Squares (comprehension): [1, 4, 9, 16, 25]<br>
+Even squares: [4, 16, 36, 64, 100]
+        </div>
+        <div class="rabbit-tip">
+            <strong>List Power:</strong> Lists can hold mixed data types and grow/shrink as needed.
+        </div>
+
+    </section>
+
+    <!-- Section 7: Tuples -->
+    <section class="lesson-section section-tuples">
+        <h1>🎁 7. Tuples - Immutable Collections</h1>
+        <p>Tuples are like sealed packages - once created, their contents can't be changed. Perfect for constant data!</p>
+
+        <h2>🔒 Tuple Basics</h2>
+        <div class="code-label">TUPLES IN ACTION</div>
+        <pre><code># Creating tuples
+colors = ("red", "green", "blue")
+coordinates = (40.7128, -74.0060)
+single_item = ("hello",)  # Note the comma!
+
+print("Colors tuple:", colors)
+print("Coordinates:", coordinates)
+print("Single item:", single_item)
+
+# Tuple operations
+print("First color:", colors[0])
+print("Last color:", colors[-1])
+print("Slice:", colors[1:3])
+
+# Tuple unpacking
+r, g, b = colors
+print(f"RGB values: R={r}, G={g}, B={b}")
+
+# Tuples are immutable - this would cause an error:
+# colors[0] = "yellow"  # ❌ Cannot modify tuple!
+</code></pre>
+
+        <div class="output">
+Colors tuple: ('red', 'green', 'blue')<br>
+Coordinates: (40.7128, -74.006)<br>
+Single item: ('hello',)<br>
+First color: red<br>
+Last color: blue<br>
+Slice: ('green', 'blue')<br>
+RGB values: R=red, G=green, B=blue
+        </div>
+
+        <div class="rabbit-tip">
+            <strong>When to use tuples:</strong> For data that shouldn't change, like coordinates, configurations, or constant sets.
+        </div>
+    </section>
+
+    <!-- Section 8: Dictionaries -->
+    <section class="lesson-section section-dictionaries">
+        <h1>🗂️ 8. Dictionaries - Key-Value Storage</h1>
+        <p>Dictionaries are like smart address books - you look up information using keys instead of positions!</p>
+
+        <h2>📖 Dictionary Operations</h2>
+        <div class="code-label">DICTIONARY BASICS</div>
+        <pre><code># Creating dictionaries
+student = {
+    "name": "Alice",
+    "age": 20,
+    "major": "Computer Science",
+    "gpa": 3.8
+}
+
+car = dict(brand="Toyota", model="Camry", year=2022)
+
+print("Student info:", student)
+print("Car info:", car)
+
+# Accessing values
+print("Student name:", student["name"])
+print("Student age:", student.get("age"))
+print("Unknown key:", student.get("height", "Not specified"))
+
+# Modifying dictionaries
+student["year"] = "Junior"
+student["courses"] = ["Python", "Algorithms", "Database"]
+del student["gpa"]
+
+print("Updated student:", student)
+</code></pre>
+
+        <div class="output">
+Student info: {'name': 'Alice', 'age': 20, 'major': 'Computer Science', 'gpa': 3.8}<br>
+Car info: {'brand': 'Toyota', 'model': 'Camry', 'year': 2022}<br>
+Student name: Alice<br>
+Student age: 20<br>
+Unknown key: Not specified<br>
+Updated student: {'name': 'Alice', 'age': 20, 'major': 'Computer Science', 'year': 'Junior', 'courses': ['Python', 'Algorithms', 'Database']}
+        </div>
+
+        <h2>🔄 Dictionary Iteration</h2>
+        <div class="code-label">LOOPING THROUGH DICTS</div>
+        <pre><code>inventory = {
+    "apples": 15,
+    "bananas": 8,
+    "oranges": 12,
+    "carrots": 20
+}
+
+print("Inventory items:")
+for item in inventory:
+    print(f"  - {item}: {inventory[item]}")
+
+print("\nUsing items():")
+for key, value in inventory.items():
+    print(f"  {key} -> {value}")
+
+print("\nJust keys:", list(inventory.keys()))
+print("Just values:", list(inventory.values()))
+</code></pre>
+
+        <div class="output">
+Inventory items:<br>
+  - apples: 15<br>
+  - bananas: 8<br>
+  - oranges: 12<br>
+  - carrots: 20<br>
+<br>
+Using items():<br>
+  apples -> 15<br>
+  bananas -> 8<br>
+  oranges -> 12<br>
+  carrots -> 20<br>
+<br>
+Just keys: ['apples', 'bananas', 'oranges', 'carrots']<br>
+Just values: [15, 8, 12, 20]
+        </div>
+    </section>
+
+    <!-- Section 9: Conditionals -->
+    <section class="lesson-section section-conditionals">
+        <h1>🎭 9. Conditionals - Decision Making</h1>
+        <p>Conditionals help your programs make decisions, just like choosing which carrot patch to visit!</p>
+
+        <div class="rabbit-tip">
+            <strong>Logic Flow:</strong> Programs without conditionals are like bunnies that only hop in straight lines!
+        </div>
+
+        <h2>🤔 If-Else Statements</h2>
+        <div class="code-label">DECISION MAKING</div>
+        <pre><code># Basic conditional
+temperature = 25
+
+if temperature > 30:
+    print("It's hot! Stay in the burrow. 🌞")
+elif temperature > 20:
+    print("Perfect weather for hopping! 🌤️")
+elif temperature > 10:
+    print("A bit chilly, but still good for exercise.")
+else:
+    print("Too cold! Time for indoor activities. ❄️")
+
+# Multiple conditions
+is_weekend = True
+has_carrots = False
+
+if is_weekend and has_carrots:
+    print("Perfect weekend! Games and snacks! 🎉")
+elif is_weekend and not has_carrots:
+    print("Weekend, but need to find carrots first!")
+elif not is_weekend and has_carrots:
+    print("Weekday treat! Quick carrot break.")
+else:
+    print("Regular weekday. Time to work! 💼")
+</code></pre>
+
+        <div class="output">
+Perfect weather for hopping! 🌤️<br>
+Weekend, but need to find carrots first!
+        </div>
+
+        <h2>🎯 Conditional Expressions</h2>
+        <div class="code-label">TERNARY OPERATOR</div>
+        <pre><code># Traditional if-else
+score = 85
+if score >= 50:
+    result = "Pass"
+else:
+    result = "Fail"
+
+# Ternary operator (one-liner)
+result_ternary = "Pass" if score >= 50 else "Fail"
+
+# Multiple conditions in one line
+grade = "A" if score >= 90 else "B" if score >= 80 else "C" if score >= 70 else "F"
+
+print(f"Score: {score}")
+print(f"Result: {result}")
+print(f"Ternary result: {result_ternary}")
+print(f"Grade: {grade}")
+</code></pre>
+
+        <div class="output">
+Score: 85<br>
+Result: Pass<br>
+Ternary result: Pass<br>
+Grade: B
+        </div>
+    </section>
+
+    <!-- Section 10: Loops -->
+    <section class="lesson-section section-loops">
+        <h1>🔄 10. Loops - Repetition Power</h1>
+        <p>Loops automate repetitive tasks, like a bunny hopping around the same path to create a trail!</p>
+
+        <h2>🐇 For Loops</h2>
+        <div class="code-label">ITERATION</div>
+        <pre><code># Looping through lists
+fruits = ["apple", "banana", "cherry", "date"]
+
+print("My fruit collection:")
+for fruit in fruits:
+    print(f"  - {fruit.capitalize()}")
+
+# Looping with index
+print("\nFruits with positions:")
+for index, fruit in enumerate(fruits):
+    print(f"  {index + 1}. {fruit}")
+
+# Range loops
+print("\nCounting practice:")
+for i in range(1, 6):
+    print(f"  Count: {i}")
+
+print("\nEven numbers:")
+for i in range(2, 11, 2):
+    print(f"  {i}")
+</code></pre>
+
+        <div class="output">
+My fruit collection:<br>
+  - Apple<br>
+  - Banana<br>
+  - Cherry<br>
+  - Date<br>
+<br>
+Fruits with positions:<br>
+  1. apple<br>
+  2. banana<br>
+  3. cherry<br>
+  4. date<br>
+<br>
+Counting practice:<br>
+  Count: 1<br>
+  Count: 2<br>
+  Count: 3<br>
+  Count: 4<br>
+  Count: 5<br>
+<br>
+Even numbers:<br>
+  2<br>
+  4<br>
+  6<br>
+  8<br>
+  10
+        </div>
+
+        <h2>⏰ While Loops</h2>
+        <div class="code-label">CONDITIONAL LOOPS</div>
+        <pre><code># Basic while loop
+countdown = 5
+while countdown > 0:
+    print(f"Countdown: {countdown}")
+    countdown -= 1
+print("Blast off! 🚀")
+
+# Interactive while loop
+total = 0
+print("\nNumber accumulator (enter 0 to stop):")
+while True:
+    number = int(input("Enter a number: "))
+    if number == 0:
+        break
+    total += number
+    print(f"Running total: {total}")
+
+print(f"Final total: {total}")
+</code></pre>
+
+        <div class="example">
+            <h3>🎯 Loop Control</h3>
+            <p><strong>break</strong> - Exit loop immediately<br>
+            <strong>continue</strong> - Skip to next iteration<br>
+            <strong>else</strong> - Run after loop completes normally</p>
+        </div>
+    </section>
+
+    <!-- Section 11: Functions -->
+    <section class="lesson-section section-functions">
+        <h1>⚡ 11. Functions - Code Organization</h1>
+        <p>Functions are like trained bunny tricks - define them once, use them everywhere!</p>
+        <h2>🎩 Function Basics</h2>
+        <div class="code-label">FUNCTION DEFINITION</div>
+        <pre><code># Simple function
+def greet():
+    print("Hello! Welcome to Python programming! 🐰")
+
+# Function with parameters
+def greet_person(name, time_of_day="day"):
+    print(f"Good {time_of_day}, {name}! Ready to code?")
+
+# Function with return value
+def calculate_area(length, width):
+    area = length * width
+    return area
+
+# Using functions
+greet()
+greet_person("Alice")
+greet_person("Bob", "evening")
+
+room_area = calculate_area(10, 5)
+print(f"Room area: {room_area} square units")
+</code></pre>
+
+        <div class="output">
+Hello! Welcome to Python programming! 🐰<br>
+Good day, Alice! Ready to code?<br>
+Good evening, Bob! Ready to code?<br>
+Room area: 50 square units
+        </div>
+
+        <h2>🎪 Advanced Functions</h2>
+        <div class="code-label">FUNCTION FEATURES</div>
+        <pre><code># Default parameters
+def create_profile(name, age, city="Unknown", country="Unknown"):
+    return f"{name}, {age} years old, from {city}, {country}"
+
+# Variable arguments
+def shopping_list(*items):
+    print("Shopping list:")
+    for item in items:
+        print(f"  - {item}")
+
+# Keyword arguments
+def configure_settings(**settings):
+    for key, value in settings.items():
+        print(f"{key}: {value}")
+
+# Using advanced functions
+print(create_profile("Charlie", 25))
+print(create_profile("Diana", 30, "Paris", "France"))
+
+shopping_list("carrots", "lettuce", "cabbage")
+configure_settings(theme="dark", language="Python", version=3.9)
+</code></pre>
+
+        <div class="output">
+Charlie, 25 years old, from Unknown, Unknown<br>
+Diana, 30 years old, from Paris, France<br>
+Shopping list:<br>
+  - carrots<br>
+  - lettuce<br>
+  - cabbage<br>
+theme: dark<br>
+language: Python<br>
+version: 3.9
+        </div>
+         <div class="rabbit-tip">
+            <strong>Function Philosophy:</strong> Write once, use many times. Keep your code DRY (Don't Repeat Yourself)!
+        </div>
+    </section>
+
+    <!-- Section 12: File Handling -->
+    <section class="lesson-section section-files">
+        <h1>📁 12. File Handling - Data Persistence</h1>
+        <p>File handling lets your programs remember things between runs, like a bunny remembering carrot locations!</p>
+
+        <h2>📝 Reading and Writing Files</h2>
+        <div class="code-label">FILE OPERATIONS</div>
+        <pre><code># Writing to a file
+with open("bunny_notes.txt", "w") as file:
+    file.write("Bunny Programming Notes 🐰\n")
+    file.write("=====================\n")
+    file.write("1. Python is fun!\n")
+    file.write("2. Keep code organized\n")
+    file.write("3. Practice daily\n")
+
+print("File written successfully!")
+
+# Reading the entire file
+print("\nReading entire file:")
+with open("bunny_notes.txt", "r") as file:
+    content = file.read()
+    print(content)
+
+# Reading line by line
+print("Reading line by line:")
+with open("bunny_notes.txt", "r") as file:
+    for line_num, line in enumerate(file, 1):
+        print(f"{line_num}: {line.strip()}")
+</code></pre>
+
+        <div class="output">
+File written successfully!<br>
+<br>
+Reading entire file:<br>
+Bunny Programming Notes 🐰<br>
+=====================<br>
+1. Python is fun!<br>
+2. Keep code organized<br>
+3. Practice daily<br>
+<br>
+Reading line by line:<br>
+1: Bunny Programming Notes 🐰<br>
+2: =====================<br>
+3: 1. Python is fun!<br>
+4: 2. Keep code organized<br>
+5: 3. Practice daily
+        </div>
+
+        <h2>📊 CSV File Handling</h2>
+        <div class="code-label">DATA FILES</div>
+        <pre><code># Working with CSV data
+import csv
+
+# Writing CSV data
+with open('inventory.csv', 'w', newline='') as file:
+    writer = csv.writer(file)
+    writer.writerow(['Item', 'Quantity', 'Price'])
+    writer.writerow(['Carrot', 50, 1.5])
+    writer.writerow(['Lettuce', 30, 2.0])
+    writer.writerow(['Cabbage', 20, 1.8])
+
+print("CSV file created!")
+
+# Reading CSV data
+print("\nReading CSV file:")
+with open('inventory.csv', 'r') as file:
+    reader = csv.reader(file)
+    for row in reader:
+        print(f"{row[0]:<10} {row[1]:<10} {row[2]:<10}")
+</code></pre>
+
+        <div class="output">
+CSV file created!<br>
+<br>
+Reading CSV file:<br>
+Item       Quantity   Price     <br>
+Carrot     50         1.5       <br>
+Lettuce    30         2.0       <br>
+Cabbage    20         1.8
+        </div>
+    </section>
+
+    <!-- Section 13: OOP -->
+    <section class="lesson-section section-oop">
+        <h1>🏗️ 13. OOP - Object-Oriented Programming</h1>
+        <p>OOP lets you create blueprints for objects, like designing the perfect bunny burrow!</p>
+
+        <div class="rabbit-tip">
+            <strong>OOP Concept:</strong> Objects combine data (attributes) and behavior (methods) in one package.
+        </div>
+
+        <h2>🐇 Classes and Objects</h2>
+        <div class="code-label">CLASS DEFINITION</div>
+        <pre><code>class Bunny:
+    # Class attribute (shared by all bunnies)
+    species = "Oryctolagus cuniculus"
+    
+    # Constructor method
+    def __init__(self, name, color, age):
+        # Instance attributes (unique to each bunny)
+        self.name = name
+        self.color = color
+        self.age = age
+        self.energy = 100
+    
+    # Instance methods
+    def hop(self):
+        if self.energy >= 10:
+            self.energy -= 10
+            print(f"{self.name} hops around happily! 🐇")
+        else:
+            print(f"{self.name} is too tired to hop!")
+    
+    def eat(self, food):
+        self.energy += 20
+        print(f"{self.name} eats {food}. Energy: {self.energy}")
+    
+    def describe(self):
+        print(f"{self.name} is a {self.color} {self.species}, {self.age} years old")
+
+# Creating objects
+bunny1 = Bunny("Fluffy", "white", 2)
+bunny2 = Bunny("Spot", "brown", 3)
+
+# Using objects
+bunny1.describe()
+bunny1.hop()
+bunny1.eat("carrot")
+
+bunny2.describe()
+bunny2.hop()
+bunny2.hop()
+bunny2.eat("lettuce")
+</code></pre>
+
+        <div class="output">
+Fluffy is a white Oryctolagus cuniculus, 2 years old<br>
+Fluffy hops around happily! 🐇<br>
+Fluffy eats carrot. Energy: 110<br>
+Spot is a brown Oryctolagus cuniculus, 3 years old<br>
+Spot hops around happily! 🐇<br>
+Spot hops around happily! 🐇<br>
+Spot eats lettuce. Energy: 110
+        </div>
+
+        <h2>🎯 Inheritance</h2>
+        <div class="code-label">OOP ADVANCED</div>
+        <pre><code># Parent class
+class Animal:
+    def __init__(self, name, species):
+        self.name = name
+        self.species = species
+    
+    def speak(self):
+        pass
+    
+    def describe(self):
+        print(f"{self.name} is a {self.species}")
+
+# Child classes
+class Rabbit(Animal):
+    def __init__(self, name, ear_length):
+        super().__init__(name, "Rabbit")
+        self.ear_length = ear_length
+    
+    def speak(self):
+        return "Squeak! 🐰"
+    
+    def hop(self):
+        print(f"{self.name} hops around!")
+
+class Fox(Animal):
+    def __init__(self, name, speed):
+        super().__init__(name, "Fox")
+        self.speed = speed
+    
+    def speak(self):
+        return "Ring-ding-ding-ding-dingeringeding! 🦊"
+
+# Using inheritance
+bugs = Rabbit("Bugs", "long")
+todd = Fox("Todd", "fast")
+
+bugs.describe()
+print(f"{bugs.name} says: {bugs.speak()}")
+bugs.hop()
+
+todd.describe()
+print(f"{todd.name} says: {todd.speak()}")
+</code></pre>
+
+        <div class="output">
+Bugs is a Rabbit<br>
+Bugs says: Squeak! 🐰<br>
+Bugs hops around!<br>
+Todd is a Fox<br>
+Todd says: Ring-ding-ding-ding-dingeringeding! 🦊
+        </div>
+    </section>
+
+    <!-- Section 14: Modules -->
+    <section class="lesson-section section-modules">
+        <h1>🧩 14. Modules - Code Organization</h1>
+        <p>Modules are like different rooms in a bunny warren - each has a specific purpose and they work together!</p>
+
+        <h2>🛠️ Using Built-in Modules</h2>
+        <div class="code-label">STANDARD LIBRARY</div>
+        <pre><code># Math module
+import math
+print("Math operations:")
+print(f"Square root of 16: {math.sqrt(16)}")
+print(f"Pi: {math.pi:.4f}")
+print(f"Factorial of 5: {math.factorial(5)}")
+
+# Random module
+import random
+print("\nRandom numbers:")
+print(f"Random integer: {random.randint(1, 100)}")
+print(f"Random choice: {random.choice(['apple', 'banana', 'cherry'])}")
+print(f"Random sample: {random.sample(range(1, 50), 5)}")
+
+# DateTime module
+from datetime import datetime, timedelta
+print("\nDate and time:")
+now = datetime.now()
+print(f"Current: {now}")
+print(f"Formatted: {now.strftime('%Y-%m-%d %H:%M:%S')}")
+tomorrow = now + timedelta(days=1)
+print(f"Tomorrow: {tomorrow.strftime('%Y-%m-%d')}")
+</code></pre>
+
+        <div class="output">
+Math operations:<br>
+Square root of 16: 4.0<br>
+Pi: 3.1416<br>
+Factorial of 5: 120<br>
+<br>
+Random numbers:<br>
+Random integer: 42<br>
+Random choice: banana<br>
+Random sample: [7, 23, 45, 12, 38]<br>
+<br>
+Date and time:<br>
+Current: 2024-01-15 14:30:25.123456<br>
+Formatted: 2024-01-15 14:30:25<br>
+Tomorrow: 2024-01-16
+        </div>
+
+        <h2>📦 Creating Custom Modules</h2>
+        <div class="code-label">MODULE CREATION</div>
+        <pre><code># Save this as bunny_utils.py
+"""
+bunny_utils.py - A collection of helpful bunny functions
+"""
+
+def calculate_carrot_needs(bunnies, days):
+    """Calculate how many carrots needed for bunnies over days"""
+    CARROTS_PER_BUNNY_PER_DAY = 2
+    return bunnies * days * CARROTS_PER_BUNNY_PER_DAY
+
+def bunny_facts():
+    """Return interesting bunny facts"""
+    return [
+        "Bunnies can jump up to 3 feet high!",
+        "A group of bunnies is called a fluffle",
+        "Bunnies have 28 teeth",
+        "They can run up to 25 mph"
+    ]
+
+def create_bunny_profile(name, color, favorite_food):
+    """Create a bunny profile dictionary"""
+    return {
+        "name": name,
+        "color": color,
+        "favorite_food": favorite_food,
+        "energy": 100
+    }
+
+# In main program (this file)
+import bunny_utils
+
+# Using our custom module
+carrots_needed = bunny_utils.calculate_carrot_needs(5, 7)
+print(f"Carrots needed: {carrots_needed}")
+
+facts = bunny_utils.bunny_facts()
+print("\nBunny Facts:")
+for fact in facts:
+    print(f"  • {fact}")
+
+fluffy = bunny_utils.create_bunny_profile("Fluffy", "white", "carrots")
+print(f"\nBunny Profile: {fluffy}")
+</code></pre>
+
+        <div class="output">
+Carrots needed: 70<br>
+<br>
+Bunny Facts:<br>
+  • Bunnies can jump up to 3 feet high!<br>
+  • A group of bunnies is called a fluffle<br>
+  • Bunnies have 28 teeth<br>
+  • They can run up to 25 mph<br>
+<br>
+Bunny Profile: {'name': 'Fluffy', 'color': 'white', 'favorite_food': 'carrots', 'energy': 100}
+        </div>
+    </section>
+
+    <!-- Section 15: Exception Handling -->
+    <section class="lesson-section section-exceptions">
+        <h1>🚨 15. Exception Handling - Error Management</h1>
+        <p>Even the best bunnies stumble sometimes. Exception handling helps your programs recover gracefully from errors!</p>
+        <h2>🛡️ Robust Error Handling</h2>
+        <div class="code-label">SAFE CODE EXECUTION</div>
+        <pre><code>def safe_division():
+    try:
+        numerator = int(input("Enter numerator: "))
+        denominator = int(input("Enter denominator: "))
+        result = numerator / denominator
+        
+    except ValueError:
+        print("❌ Please enter valid numbers!")
+        return None
+    except ZeroDivisionError:
+        print("❌ Cannot divide by zero!")
+        return None
+    except Exception as e:
+        print(f"❌ Unexpected error: {e}")
+        return None
+    else:
+        print(f"✅ Result: {result}")
+        return result
+    finally:
+        print("🔧 Cleanup completed")
+
+# Test the function
+print("Testing safe division:")
+safe_division()
+</code></pre>
+
+        <div class="example">
+            <h3>🎯 Test Scenarios:</h3>
+            <ul>
+                <li>Enter <code>10</code> and <code>2</code> - Success!</li>
+                <li>Enter <code>10</code> and <code>0</code> - Division error</li>
+                <li>Enter <code>abc</code> and <code>2</code> - Value error</li>
+            </ul>
+        </div>
+
+        <h2>🎯 Custom Exceptions</h2>
+        <div class="code-label">USER-DEFINED ERRORS</div>
+        <pre><code>class BunnyError(Exception):
+    """Custom exception for bunny-related errors"""
+    def __init__(self, message, carrot_count=0):
+        self.message = message
+        self.carrot_count = carrot_count
+        super().__init__(f"🐰 {message} (Carrots: {carrot_count})")
+
+def feed_bunny(carrots):
+    if carrots < 0:
+        raise BunnyError("Negative carrots? Really?", carrots)
+    elif carrots > 50:
+        raise BunnyError("Too many carrots!", carrots)
+    elif carrots == 0:
+        raise BunnyError("No carrots? The bunny is sad!", carrots)
+    else:
+        print(f"🍽️ Bunny happily eats {carrots} carrots!")
+
+# Test custom exceptions
+test_cases = [25, -5, 75, 0]
+
+for carrots in test_cases:
+    try:
+        feed_bunny(carrots)
+    except BunnyError as e:
+        print(f"Custom error caught: {e}")
+    print("---")
+</code></pre>
+
+        <div class="output">
+🍽️ Bunny happily eats 25 carrots!<br>
+---<br>
+Custom error caught: 🐰 Negative carrots? Really? (Carrots: -5)<br>
+---<br>
+Custom error caught: 🐰 Too many carrots! (Carrots: 75)<br>
+---<br>
+Custom error caught: 🐰 No carrots? The bunny is sad! (Carrots: 0)<br>
+---
+        </div>
+         <div class="rabbit-tip">
+            <strong>Smart Coding:</strong> Always anticipate potential errors and handle them proactively.
+        </div>
+        <div class="rabbit-tip">
+            <strong>Final Wisdom:</strong> Good programmers don't write perfect code; they write code that handles imperfections gracefully!
+        </div>
+    </section>
+</main>
+<script>
+// Get the hamburger menu and sidebar
+const menuIcon = document.getElementById('menu-icon');
+const sidebar = document.getElementById('sidebar');
+
+// When hamburger is clicked, toggle (show/hide) sidebar
+menuIcon.addEventListener('click', function() {
+    sidebar.classList.toggle('active');
+});
+
+// When clicking on any menu item, close sidebar on mobile
+document.querySelectorAll('.toc-link').forEach(item => {
+    item.addEventListener('click', function() {
+        if (window.innerWidth < 1025) { // If screen is mobile size
+            sidebar.classList.remove('active');
+        }
+    });
+});
+</script>
+</body>
+</html>

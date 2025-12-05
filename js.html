@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="js.css">
+<title>🐰 JavaScript Tutorial</title>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="site-name">
+        <span id="menu-icon" class="menu">☰</span>
+        🐰 JavaScript Tutorial 
+    </div>
+    <a href="index.html" class="home-btn">🏠 Back to Burrow</a>
+</header>
+
+<!-- Hidden radio buttons to control sections -->
+<input type="radio" name="section" id="intro" checked>
+<input type="radio" name="section" id="syntax">
+<input type="radio" name="section" id="variables">
+<input type="radio" name="section" id="datatypes">
+<input type="radio" name="section" id="strings">
+<input type="radio" name="section" id="arrays">
+<input type="radio" name="section" id="objects">
+<input type="radio" name="section" id="conditionals">
+<input type="radio" name="section" id="loops">
+<input type="radio" name="section" id="functions">
+<input type="radio" name="section" id="dom">
+<input type="radio" name="section" id="events">
+<input type="radio" name="section" id="async">
+<input type="radio" name="section" id="es6">
+<input type="radio" name="section" id="errors">
+
+<aside class="sidebar" id="sidebar">
+    <nav>
+        <ol class="toc">
+            <li><label for="intro" class="toc-link"><span class="rabbit-emoji">🐇</span>1. JavaScript Introduction</label></li>
+            <li><label for="syntax" class="toc-link"><span class="rabbit-emoji">📝</span>2. JavaScript Syntax</label></li>
+            <li><label for="variables" class="toc-link"><span class="rabbit-emoji">🎯</span>3. Variables</label></li>
+            <li><label for="datatypes" class="toc-link"><span class="rabbit-emoji">🎪</span>4. Data Types</label></li>
+            <li><label for="strings" class="toc-link"><span class="rabbit-emoji">📜</span>5. Strings</label></li>
+            <li><label for="arrays" class="toc-link"><span class="rabbit-emoji">📦</span>6. Arrays</label></li>
+            <li><label for="objects" class="toc-link"><span class="rabbit-emoji">🗂️</span>7. Objects</label></li>
+            <li><label for="conditionals" class="toc-link"><span class="rabbit-emoji">🎭</span>8. Conditionals</label></li>
+            <li><label for="loops" class="toc-link"><span class="rabbit-emoji">🔄</span>9. Loops</label></li>
+            <li><label for="functions" class="toc-link"><span class="rabbit-emoji">⚡</span>10. Functions</label></li>
+            <li><label for="dom" class="toc-link"><span class="rabbit-emoji">🏗️</span>11. DOM Manipulation</label></li>
+            <li><label for="events" class="toc-link"><span class="rabbit-emoji">🎪</span>12. Events</label></li>
+            <li><label for="async" class="toc-link"><span class="rabbit-emoji">⏰</span>13. Async/Await</label></li>
+            <li><label for="es6" class="toc-link"><span class="rabbit-emoji">🧩</span>14. ES6+ Features</label></li>
+            <li><label for="errors" class="toc-link"><span class="rabbit-emoji">🚨</span>15. Error Handling</label></li>
+        </ol>
+    </nav>
+</aside>
+
+<main class="container">
+    <div class="GitHub">
+       <a href="https://github.com/ayaelfatihi">
+    <img src="https://simpleicons.org/icons/github.svg" width="28" height="28"  alt="GitHub">
+</a>
+</div>
+    <section class="lesson-section section-intro">
+        <h1>🐇 1. JavaScript Introduction</h1>
+        <p>JavaScript is the language that brings the web to life! Created by Brendan Eich, it's the most popular programming language for web development.</p>
+        
+        <div class="rabbit-tip">
+            <strong>Bunny Wisdom:</strong> JavaScript runs in the browser - no compilation needed!
+        </div>
+
+        <h2>🚀 Why JavaScript?</h2>
+        <ul>
+            <li><strong>Frontend & Backend</strong> <span class="badge">VERSATILE</span> - With Node.js</li>
+            <li><strong>Interactive</strong> <span class="badge">DYNAMIC</span> - Reactive web pages</li>
+            <li><strong>Rich Ecosystem</strong> <span class="badge">POWER</span> - NPM and frameworks</li>
+            <li><strong>Easy to Start</strong> <span class="badge">EASY</span> - No installation required</li>
+        </ul>
+
+        <h2>🎩 Your First JavaScript Script</h2>
+        <div class="code-label">CODE</div>
+        <pre><code>// Your first JavaScript program
+console.log("Hello, World! 🐰");
+console.log("Ready to hop into coding!");
+
+// Display on web page
+document.write("&lt;h2&gt;Welcome to JavaScript!&lt;/h2&gt;");
+alert("Hello from JavaScript Bunny!");
+</code></pre>
+
+        <div class="output">
+Hello, World! 🐰<br>
+Ready to hop into coding!
+        </div>
+
+        <div class="example">
+            <h3>🎯 Try This!</h3>
+            <p>Open the browser console (F12) and type the code above. Experimentation is key to learning!</p>
+        </div>
+    </section>
+
+    <section class="lesson-section section-syntax">
+        <h1>📝 2. JavaScript Syntax</h1>
+        <p>JavaScript syntax is flexible and expressive - like an agile rabbit that can hop in all directions!</p>
+        
+        <div class="rabbit-tip">
+            <strong>Key Rule:</strong> JavaScript is case-sensitive and uses camelCase for variable names.
+        </div>
+
+        <h2>🏗️ Code Structure</h2>
+        <div class="code-label">STRUCTURED CODE</div>
+        <pre><code>// Statements end with semicolons
+let message = "Hello JavaScript!";
+
+// Blocks use curly braces
+if (true) {
+    console.log("This is inside the if block");
+    console.log("Everything is properly aligned!");
+}
+
+console.log("This is outside the if block");
+
+// Comments help document code
+// Single line comment
+
+/*
+Multi-line
+comment
+*/
+</code></pre>
+
+        <div class="output">
+This is inside the if block<br>
+Everything is properly aligned!<br>
+This is outside the if block
+        </div>
+
+        <h2>📦 Variable Declaration</h2>
+        <div class="code-label">VARIABLES</div>
+        <pre><code>// Different ways to declare variables
+var oldWay = "Old method (avoid)";
+let modernWay = "Modern method (modifiable)";
+const constantValue = "Constant value (not modifiable)";
+
+// Using variables
+let username = "CodeBunny";
+let userAge = 3;
+let codingSkills = 8.5;
+let isLearning = true;
+
+console.log(`Welcome ${username}!`);
+console.log(`Skills level: ${codingSkills}/10`);
+console.log(`Currently learning: ${isLearning}`);
+</code></pre>
+
+        <div class="output">
+Welcome CodeBunny!<br>
+Skills level: 8.5/10<br>
+Currently learning: true
+        </div>
+    </section>
+
+    <section class="lesson-section section-variables">
+        <h1>🎯 3. Variables - Data Containers</h1>
+        <p>Variables are like labeled boxes where you store your data. Give them clear names and they'll serve you well!</p>
+        
+        <div class="rabbit-tip">
+            <strong>Naming Tip:</strong> Use descriptive names like `userCount` instead of vague ones like `x` or `temp`.
+        </div>
+
+        <h2>🏷️ Naming Convention</h2>
+        <div class="code-label">GOOD VS BAD NAMES</div>
+        <pre><code>// ✅ Good variable names
+let studentCount = 25;
+let userName = "alice";
+let isLoggedIn = true;
+let maxSpeed = 120.5;
+
+// ❌ Avoid these naming patterns
+// sc = 25          // Too cryptic
+// un = "alice"     // Unclear abbreviation
+// x = true         // Meaningless
+// var1 = 120.5     // Generic
+
+// camelCase convention
+let firstName = "John";
+let lastName = "Doe";
+let isActiveUser = true;
+let hasValidLicense = false;
+
+console.log("Well-named variables:", firstName, lastName, isActiveUser);
+</code></pre>
+
+        <h2>🔍 Type Inspection</h2>
+        <div class="code-label">TYPE CHECKING</div>
+        <pre><code>// Checking variable types
+let items = ["carrot", "lettuce", "cabbage"];
+let score = 95;
+let temperature = 23.7;
+let isWeekend = false;
+let person = { name: "Bob", age: 30 };
+
+console.log("Data Type Analysis:");
+console.log(`items is: ${typeof items}`);
+console.log(`score is: ${typeof score}`);
+console.log(`temperature is: ${typeof temperature}`);
+console.log(`isWeekend is: ${typeof isWeekend}`);
+console.log(`person is: ${typeof person}`);
+
+// More precise array checking
+console.log(`Is it an array? ${Array.isArray(items)}`);
+</code></pre>
+
+        <div class="output">
+Data Type Analysis:<br>
+items is: object<br>
+score is: number<br>
+temperature is: number<br>
+isWeekend is: boolean<br>
+person is: object<br>
+Is it an array? true
+        </div>
+    </section>
+
+    <section class="lesson-section section-datatypes">
+        <h1>🎪 4. Data Types - Your Toolkit</h1>
+        <p>JavaScript offers various data types - each designed for specific tasks. Choose the right tool for the job!</p>
+
+        <h2>🛠️ Common Data Types</h2>
+        <div class="code-label">DATA TYPE EXAMPLES</div>
+        <pre><code>// Strings for text
+let message = "Learning JavaScript is fun! 🐰";
+let filename = "data.txt";
+
+// Numbers for calculations
+let itemsCount = 42;
+let price = 19.99;
+let distance = 150.75;
+
+// Booleans for decisions
+let hasAccess = true;
+let isComplete = false;
+
+// Collections
+let colors = ["red", "green", "blue"];           // Array
+let userInfo = { name: "Bob", age: 30 };        // Object
+
+// Special types
+let emptyValue = null;
+let notDefined = undefined;
+
+console.log("Data types in action:");
+console.log(`Colors: ${colors}`);
+console.log(`User info:`, userInfo);
+console.log(`Empty value: ${emptyValue}`);
+console.log(`Undefined: ${notDefined}`);
+</code></pre>
+
+        <div class="output">
+Data types in action:<br>
+Colors: red,green,blue<br>
+User info: {name: 'Bob', age: 30}<br>
+Empty value: null<br>
+Undefined: undefined
+        </div>
+
+        <div class="rabbit-tip">
+            <strong>Pro Tip:</strong> JavaScript is dynamically typed - variables can change types!
+        </div>
+    </section>
+
+    <section class="lesson-section section-strings">
+        <h1>📜 5. Strings - Text Manipulation</h1>
+        <p>Strings handle all your text needs - from simple messages to complex text processing!</p>
+
+        <h2>🔤 String Operations</h2>
+        <div class="code-label">STRING MANIPULATION</div>
+        <pre><code>// Basic string operations
+let greeting = "Hello";
+let name = "JavaScript Bunny";
+let fullGreeting = greeting + " " + name + "! 🐇";
+
+// String methods
+let text = "  JavaScript Programming  ";
+let cleanText = text.trim();
+let upperText = cleanText.toUpperCase();
+let replacedText = cleanText.replace("Programming", "Coding");
+
+console.log("String Operations:");
+console.log(`Full: ${fullGreeting}`);
+console.log(`Clean: '${cleanText}'`);
+console.log(`Upper: ${upperText}`);
+console.log(`Replaced: ${replacedText}`);
+
+// String slicing
+let message = "HelloWorld";
+console.log(`First 5: ${message.slice(0, 5)}`);
+console.log(`Last 5: ${message.slice(5)}`);
+
+// Template literals (ES6)
+let multiline = `
+    This is text
+    spanning multiple lines
+    very convenient!
+`;
+console.log(multiline);
+</code></pre>
+
+        <div class="output">
+String Operations:<br>
+Full: Hello JavaScript Bunny! 🐇<br>
+Clean: 'JavaScript Programming'<br>
+Upper: JAVASCRIPT PROGRAMMING<br>
+Replaced: JavaScript Coding<br>
+First 5: Hello<br>
+Last 5: World<br>
+<br>
+    This is text<br>
+    spanning multiple lines<br>
+    very convenient!<br>
+        </div>
+    </section>
+
+    <section class="lesson-section section-arrays">
+        <h1>📦 6. Arrays - Flexible Collections</h1>
+        <p>Arrays are your go-to for ordered, changeable collections. Think of them as expandable storage boxes!</p>
+
+        <div class="rabbit-tip">
+            <strong>Array Power:</strong> Arrays can hold mixed data types and grow/shrink as needed.
+        </div>
+
+        <h2>🔄 Array Operations</h2>
+        <div class="code-label">ARRAY MANIPULATION</div>
+        <pre><code>// Creating and modifying arrays
+let inventory = ["carrot", "lettuce", "cabbage"];
+console.log("Initial:", inventory);
+
+// Adding items
+inventory.push("broccoli");
+inventory.unshift("spinach");
+console.log("After adding:", inventory);
+
+// Removing items
+let removed = inventory.pop();  // Remove last
+let shifted = inventory.shift(); // Remove first
+console.log("After removal:", inventory);
+console.log(`Removed items: ${removed}, ${shifted}`);
+
+// Array operations
+let numbers = [1, 2, 3];
+let moreNumbers = [4, 5, 6];
+let combined = numbers.concat(moreNumbers);
+let repeated = [...numbers, ...numbers]; // Spread operator
+
+console.log("Combined:", combined);
+console.log("Repeated:", repeated);
+
+// Useful methods
+let fruits = ["apple", "banana", "cherry"];
+console.log("Index of banana:", fruits.indexOf("banana"));
+console.log("Includes orange?", fruits.includes("orange"));
+</code></pre>
+
+        <div class="output">
+Initial: ['carrot', 'lettuce', 'cabbage']<br>
+After adding: ['spinach', 'carrot', 'lettuce', 'cabbage', 'broccoli']<br>
+After removal: ['carrot', 'lettuce', 'cabbage']<br>
+Removed items: broccoli, spinach<br>
+Combined: [1, 2, 3, 4, 5, 6]<br>
+Repeated: [1, 2, 3, 1, 2, 3]<br>
+Index of banana: 1<br>
+Includes orange? false
+        </div>
+
+        <h2>🎯 Advanced Array Methods</h2>
+        <div class="code-label">ADVANCED ARRAYS</div>
+        <pre><code>// Functional array methods
+let numbers = [1, 2, 3, 4, 5];
+
+// map - transforms each element
+let squares = numbers.map(x => x ** 2);
+
+// filter - filters elements
+let evens = numbers.filter(x => x % 2 === 0);
+
+// reduce - reduces to a single value
+let sum = numbers.reduce((acc, curr) => acc + curr, 0);
+
+// forEach - executes for each element
+console.log("Original numbers:");
+numbers.forEach(num => console.log(`  - ${num}`));
+
+console.log("Squares:", squares);
+console.log("Evens:", evens);
+console.log("Sum:", sum);
+
+// Finding elements
+let firstEven = numbers.find(x => x % 2 === 0);
+let allPositive = numbers.every(x => x > 0);
+
+console.log("First even:", firstEven);
+console.log("All positive?", allPositive);
+</code></pre>
+
+        <div class="output">
+Original numbers:<br>
+  - 1<br>
+  - 2<br>
+  - 3<br>
+  - 4<br>
+  - 5<br>
+Squares: [1, 4, 9, 16, 25]<br>
+Evens: [2, 4]<br>
+Sum: 15<br>
+First even: 2<br>
+All positive? true
+        </div>
+    </section>
+
+    <section class="lesson-section section-objects">
+        <h1>🗂️ 7. Objects - Key-Value Storage</h1>
+        <p>Objects are like smart address books - you look up information using keys instead of positions!</p>
+
+        <h2>📖 Object Operations</h2>
+        <div class="code-label">OBJECT BASICS</div>
+        <pre><code>// Creating objects
+let student = {
+    name: "Alice",
+    age: 20,
+    major: "Computer Science",
+    gpa: 3.8,
+    isEnrolled: true
+};
+
+let car = {
+    brand: "Toyota",
+    model: "Camry", 
+    year: 2022,
+    start: function() {
+        return `${this.brand} ${this.model} starts!`;
+    }
+};
+
+console.log("Student info:", student);
+console.log("Car info:", car);
+
+// Accessing values
+console.log("Student name:", student.name);
+console.log("Student age:", student["age"]);
+console.log("Car start:", car.start());
+
+// Modifying objects
+student.year = "Junior";
+student.courses = ["JavaScript", "Algorithms", "Database"];
+delete student.gpa;
+
+console.log("Updated student:", student);
+</code></pre>
+
+        <div class="output">
+Student info: {name: 'Alice', age: 20, major: 'Computer Science', gpa: 3.8, isEnrolled: true}<br>
+Car info: {brand: 'Toyota', model: 'Camry', year: 2022, start: ƒ}<br>
+Student name: Alice<br>
+Student age: 20<br>
+Car start: Toyota Camry starts!<br>
+Updated student: {name: 'Alice', age: 20, major: 'Computer Science', isEnrolled: true, year: 'Junior', courses: Array(3)}
+        </div>
+
+        <h2>🔄 Object Iteration</h2>
+        <div class="code-label">LOOPING THROUGH OBJECTS</div>
+        <pre><code>let inventory = {
+    apples: 15,
+    bananas: 8,
+    oranges: 12,
+    carrots: 20
+};
+
+console.log("Inventory items:");
+for (let item in inventory) {
+    console.log(`  - ${item}: ${inventory[item]}`);
+}
+
+console.log("\nUsing Object.entries():");
+for (let [key, value] of Object.entries(inventory)) {
+    console.log(`  ${key} -> ${value}`);
+}
+
+console.log("\nJust keys:", Object.keys(inventory));
+console.log("Just values:", Object.values(inventory));
+
+// Object methods
+let bunny = {
+    name: "Fluffy",
+    color: "white",
+    hop: function() {
+        return `${this.name} hops around happily!`;
+    },
+    eat(food) {  // Shorthand method syntax
+        return `${this.name} eats ${food}. Yum!`;
+    }
+};
+
+console.log(bunny.hop());
+console.log(bunny.eat("carrot"));
+</code></pre>
+
+        <div class="output">
+Inventory items:<br>
+  - apples: 15<br>
+  - bananas: 8<br>
+  - oranges: 12<br>
+  - carrots: 20<br>
+<br>
+Using Object.entries():<br>
+  apples -> 15<br>
+  bananas -> 8<br>
+  oranges -> 12<br>
+  carrots -> 20<br>
+<br>
+Just keys: ['apples', 'bananas', 'oranges', 'carrots']<br>
+Just values: [15, 8, 12, 20]<br>
+Fluffy hops around happily!<br>
+Fluffy eats carrot. Yum!
+        </div>
+    </section>
+
+    <section class="lesson-section section-conditionals">
+        <h1>🎭 8. Conditionals - Decision Making</h1>
+        <p>Conditionals help your programs make decisions, just like choosing which carrot patch to visit!</p>
+
+        <div class="rabbit-tip">
+            <strong>Logic Flow:</strong> Programs without conditionals are like bunnies that only hop in straight lines!
+        </div>
+
+        <h2>If-Else Statements</h2>
+        <div class="code-label">DECISION MAKING</div>
+        <pre><code>// Basic conditional
+let temperature = 25;
+
+if (temperature > 30) {
+    console.log("It's hot! Stay in the burrow. 🌞");
+} else if (temperature > 20) {
+    console.log("Perfect weather for hopping! 🌤️");
+} else if (temperature > 10) {
+    console.log("A bit chilly, but still good for exercise.");
+} else {
+    console.log("Too cold! Time for indoor activities. ❄️");
+}
+
+// Multiple conditions
+let isWeekend = true;
+let hasCarrots = false;
+
+if (isWeekend && hasCarrots) {
+    console.log("Perfect weekend! Games and snacks! 🎉");
+} else if (isWeekend && !hasCarrots) {
+    console.log("Weekend, but need to find carrots first!");
+} else if (!isWeekend && hasCarrots) {
+    console.log("Weekday treat! Quick carrot break.");
+} else {
+    console.log("Regular weekday. Time to work! 💼");
+}
+
+// Switch statement
+let day = "Monday";
+switch (day) {
+    case "Monday":
+        console.log("Start of the week! Let's hop to it!");
+        break;
+    case "Friday":
+        console.log("Weekend is near! Almost there!");
+        break;
+    case "Saturday":
+    case "Sunday":
+        console.log("Weekend! Time to relax and play!");
+        break;
+    default:
+        console.log("Regular day. Keep hopping!");
+}
+</code></pre>
+
+        <div class="output">
+Perfect weather for hopping! 🌤️<br>
+Weekend, but need to find carrots first!<br>
+Start of the week! Let's hop to it!
+        </div>
+
+        <h2>🎯 Conditional Expressions</h2>
+        <div class="code-label">TERNARY OPERATOR</div>
+        <pre><code>// Traditional if-else
+let score = 85;
+let result;
+if (score >= 50) {
+    result = "Pass";
+} else {
+    result = "Fail";
+}
+
+// Ternary operator (one-liner)
+let resultTernary = score >= 50 ? "Pass" : "Fail";
+
+// Multiple conditions in one line
+let grade = score >= 90 ? "A" : 
+            score >= 80 ? "B" : 
+            score >= 70 ? "C" : "F";
+
+console.log(`Score: ${score}`);
+console.log(`Result: ${result}`);
+console.log(`Ternary result: ${resultTernary}`);
+console.log(`Grade: ${grade}`);
+
+// Short-circuit evaluation
+let username = "";
+let displayName = username || "Guest";
+console.log(`Welcome, ${displayName}!`);
+</code></pre>
+
+        <div class="output">
+Score: 85<br>
+Result: Pass<br>
+Ternary result: Pass<br>
+Grade: B<br>
+Welcome, Guest!
+        </div>
+    </section>
+
+    <!-- Section 9: Loops -->
+    <section class="lesson-section section-loops">
+        <h1>🔄 9. Loops - Repetition Power</h1>
+        <p>Loops automate repetitive tasks, like a bunny hopping around the same path to create a trail!</p>
+
+        <h2>🐇 For Loops</h2>
+        <div class="code-label">ITERATION</div>
+        <pre><code>// Looping through arrays
+let fruits = ["apple", "banana", "cherry", "date"];
+
+console.log("My fruit collection:");
+for (let fruit of fruits) {
+    console.log(`  - ${fruit.charAt(0).toUpperCase() + fruit.slice(1)}`);
+}
+
+// Looping with index
+console.log("\nFruits with positions:");
+for (let i = 0; i < fruits.length; i++) {
+    console.log(`  ${i + 1}. ${fruits[i]}`);
+}
+
+// Classic for loop
+console.log("\nCounting practice:");
+for (let i = 1; i <= 5; i++) {
+    console.log(`  Count: ${i}`);
+}
+
+console.log("\nEven numbers:");
+for (let i = 2; i <= 10; i += 2) {
+    console.log(`  ${i}`);
+}
+
+// for...in for objects
+let bunny = { name: "Fluffy", color: "white", age: 2 };
+console.log("\nBunny properties:");
+for (let key in bunny) {
+    console.log(`  ${key}: ${bunny[key]}`);
+}
+</code></pre>
+
+        <div class="output">
+My fruit collection:<br>
+  - Apple<br>
+  - Banana<br>
+  - Cherry<br>
+  - Date<br>
+<br>
+Fruits with positions:<br>
+  1. apple<br>
+  2. banana<br>
+  3. cherry<br>
+  4. date<br>
+<br>
+Counting practice:<br>
+  Count: 1<br>
+  Count: 2<br>
+  Count: 3<br>
+  Count: 4<br>
+  Count: 5<br>
+<br>
+Even numbers:<br>
+  2<br>
+  4<br>
+  6<br>
+  8<br>
+  10<br>
+<br>
+Bunny properties:<br>
+  name: Fluffy<br>
+  color: white<br>
+  age: 2
+        </div>
+
+        <h2>⏰ While Loops</h2>
+        <div class="code-label">CONDITIONAL LOOPS</div>
+        <pre><code>// Basic while loop
+let countdown = 5;
+while (countdown > 0) {
+    console.log(`Countdown: ${countdown}`);
+    countdown--;
+}
+console.log("Blast off! 🚀");
+
+// Do-while loop (executes at least once)
+let attempts = 0;
+do {
+    attempts++;
+    console.log(`Attempt ${attempts}: Trying to find carrots...`);
+} while (attempts < 3 && Math.random() < 0.7);
+console.log(`Found carrots after ${attempts} attempts!`);
+
+// Loop control with break and continue
+console.log("\nNumber processing:");
+for (let i = 1; i <= 10; i++) {
+    if (i === 5) continue; // Skip 5
+    if (i === 8) break;    // Stop at 8
+    console.log(`  Processing: ${i}`);
+}
+</code></pre>
+
+        <div class="example">
+            <h3>🎯 Loop Control</h3>
+            <p><strong>break</strong> - Exit loop immediately<br>
+            <strong>continue</strong> - Skip to next iteration<br>
+            <strong>return</strong> - Exit function (and loop if inside function)</p>
+        </div>
+    </section>
+
+    <!-- Section 10: Functions -->
+    <section class="lesson-section section-functions">
+        <h1>⚡ 10. Functions - Code Organization</h1>
+        <p>Functions are like trained bunny tricks - define them once, use them everywhere!</p>
+
+        <div class="rabbit-tip">
+            <strong>Function Philosophy:</strong> Write once, use many times. Keep your code DRY (Don't Repeat Yourself)!
+        </div>
+
+        <h2>🎩 Function Basics</h2>
+        <div class="code-label">FUNCTION DEFINITION</div>
+        <pre><code>// Function declaration
+function greet() {
+    console.log("Hello! Welcome to JavaScript programming! 🐰");
+}
+
+// Function with parameters
+function greetPerson(name, timeOfDay = "day") {
+    console.log(`Good ${timeOfDay}, ${name}! Ready to code?`);
+}
+
+// Function with return value
+function calculateArea(length, width) {
+    return length * width;
+}
+
+// Function expression
+const multiply = function(a, b) {
+    return a * b;
+};
+
+// Using functions
+greet();
+greetPerson("Alice");
+greetPerson("Bob", "evening");
+
+let roomArea = calculateArea(10, 5);
+console.log(`Room area: ${roomArea} square units`);
+
+let product = multiply(4, 7);
+console.log(`Product: ${product}`);
+</code></pre>
+
+        <div class="output">
+Hello! Welcome to JavaScript programming! 🐰<br>
+Good day, Alice! Ready to code?<br>
+Good evening, Bob! Ready to code?<br>
+Room area: 50 square units<br>
+Product: 28
+        </div>
+
+        <h2>🎪 Advanced Functions</h2>
+        <div class="code-label">FUNCTION FEATURES</div>
+        <pre><code>// Arrow functions (ES6)
+const square = (x) => x * x;
+const add = (a, b) => a + b;
+
+// Higher-order functions
+function createMultiplier(factor) {
+    return function(number) {
+        return number * factor;
+    };
+}
+
+const double = createMultiplier(2);
+const triple = createMultiplier(3);
+
+console.log(`Double 5: ${double(5)}`);
+console.log(`Triple 5: ${triple(5)}`);
+
+// Callback functions
+function processNumbers(numbers, callback) {
+    let results = [];
+    for (let num of numbers) {
+        results.push(callback(num));
+    }
+    return results;
+}
+
+let numbers = [1, 2, 3, 4, 5];
+let squared = processNumbers(numbers, square);
+let doubled = processNumbers(numbers, double);
+
+console.log("Numbers:", numbers);
+console.log("Squared:", squared);
+console.log("Doubled:", doubled);
+
+// Rest parameters
+function sumAll(...numbers) {
+    return numbers.reduce((acc, curr) => acc + curr, 0);
+}
+
+console.log(`Sum: ${sumAll(1, 2, 3, 4, 5)}`);
+console.log(`Sum: ${sumAll(10, 20)}`);
+</code></pre>
+
+        <div class="output">
+Double 5: 10<br>
+Triple 5: 15<br>
+Numbers: [1, 2, 3, 4, 5]<br>
+Squared: [1, 4, 9, 16, 25]<br>
+Doubled: [2, 4, 6, 8, 10]<br>
+Sum: 15<br>
+Sum: 30
+        </div>
+    </section>
+
+    <section class="lesson-section section-dom">
+        <h1>🏗️ 11. DOM Manipulation - Web Page Control</h1>
+        <p>The DOM (Document Object Model) lets JavaScript interact with HTML elements, like a bunny rearranging its burrow!</p>
+
+        <h2>🎯 Selecting Elements</h2>
+        <div class="code-label">DOM SELECTION</div>
+        <pre><code>// Different ways to select elements
+let byId = document.getElementById("main");
+let byClass = document.getElementsByClassName("item");
+let byTag = document.getElementsByTagName("div");
+let byQuery = document.querySelector("#main .item");
+let byQueryAll = document.querySelectorAll(".item");
+
+console.log("DOM Selection Methods:");
+console.log("By ID:", byId);
+console.log("By Class:", byClass);
+console.log("By Tag:", byTag);
+console.log("By Query:", byQuery);
+console.log("By Query All:", byQueryAll);
+
+// Creating and modifying elements
+let newDiv = document.createElement("div");
+newDiv.textContent = "Hello, I'm a new div!";
+newDiv.className = "bunny-message";
+newDiv.style.color = "brown";
+newDiv.style.fontWeight = "bold";
+
+// Adding to page
+document.body.appendChild(newDiv);
+
+// Event handling
+newDiv.addEventListener("click", function() {
+    this.textContent = "Clicked! 🐰";
+    this.style.backgroundColor = "#fed7d7";
+});
+</code></pre>
+
+        <div class="example">
+            <h3>🎯 Try This!</h3>
+            <p>Open the browser console and try these DOM methods on this page. Watch how elements respond!</p>
+        </div>
+
+        <h2>🎨 Dynamic Styling</h2>
+        <div class="code-label">STYLE MANIPULATION</div>
+        <pre><code>// Changing styles dynamically
+function createBunnyButton() {
+    let button = document.createElement("button");
+    button.textContent = "Hop! 🐇";
+    button.style.cssText = `
+        padding: 10px 20px;
+        background: linear-gradient(135deg, #e53e3e, #dd6b20);
+        color: white;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+        font-size: 16px;
+        margin: 10px;
+        transition: all 0.3s ease;
+    `;
+    
+    button.addEventListener("mouseover", function() {
+        this.style.transform = "scale(1.1)";
+        this.style.boxShadow = "0 4px 12px rgba(229, 62, 62, 0.3)";
+    });
+    
+    button.addEventListener("mouseout", function() {
+        this.style.transform = "scale(1)";
+        this.style.boxShadow = "none";
+    });
+    
+    button.addEventListener("click", function() {
+        let messages = ["Hop!", "Jump!", "Bounce!", "Leap!"];
+        let randomMessage = messages[Math.floor(Math.random() * messages.length)];
+        this.textContent = `${randomMessage} 🐰`;
+    });
+    
+    return button;
+}
+
+// Add button to page
+document.body.appendChild(createBunnyButton());
+</code></pre>
+    </section>
+
+    <section class="lesson-section section-events">
+        <h1>🎪 12. Events - Interactive Web Pages</h1>
+        <p>Events make your web pages responsive, like a bunny reacting to carrots appearing!</p>
+
+        <div class="rabbit-tip">
+            <strong>Event Magic:</strong> Events turn static pages into interactive experiences!
+        </div>
+
+        <h2>🎯 Event Handling</h2>
+        <div class="code-label">EVENT BASICS</div>
+        <pre><code>// Different ways to handle events
+function handleClick() {
+    console.log("Button clicked!");
+}
+
+// Event listener with function
+document.addEventListener("DOMContentLoaded", function() {
+    console.log("Page loaded and ready!");
+});
+
+// Mouse events
+function setupBunnyInteraction() {
+    let area = document.createElement("div");
+    area.style.cssText = `
+        width: 200px;
+        height: 200px;
+        background: #fed7d7;
+        border: 2px solid #e53e3e;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 20px 0;
+        font-weight: bold;
+    `;
+    area.textContent = "Bunny Play Area 🐇";
+    
+    // Mouse events
+    area.addEventListener("click", function(e) {
+        this.textContent = `Clicked at (${e.offsetX}, ${e.offsetY})`;
+        this.style.backgroundColor = "#feebc8";
+    });
+    
+    area.addEventListener("mouseenter", function() {
+        this.style.transform = "scale(1.05)";
+        this.textContent = "Hello! 👋";
+    });
+    
+    area.addEventListener("mouseleave", function() {
+        this.style.transform = "scale(1)";
+        this.textContent = "Bunny Play Area 🐇";
+        this.style.backgroundColor = "#fed7d7";
+    });
+    
+    document.body.appendChild(area);
+}
+
+setupBunnyInteraction();
+</code></pre>
+
+        <h2>⌨️ Keyboard Events</h2>
+        <div class="code-label">KEYBOARD INTERACTION</div>
+        <pre><code>// Keyboard event handling
+function setupKeyboardGame() {
+    let gameArea = document.createElement("div");
+    gameArea.style.cssText = `
+        width: 300px;
+        height: 100px;
+        background: #2d3748;
+        color: white;
+        border: 2px solid #e53e3e;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 20px 0;
+        font-family: 'Courier New', monospace;
+        font-size: 18px;
+    `;
+    gameArea.textContent = "Press any key to play!";
+    gameArea.tabIndex = 0; // Make it focusable
+    
+    let score = 0;
+    let carrots = 0;
+    
+    gameArea.addEventListener("keydown", function(e) {
+        e.preventDefault();
+        
+        switch(e.key) {
+            case "ArrowUp":
+                this.textContent = "↑ Hopping up!";
+                score += 10;
+                break;
+            case "ArrowDown":
+                this.textContent = "↓ Digging down!";
+                score += 5;
+                break;
+            case " ":
+                this.textContent = "SPACE Jumping high!";
+                score += 15;
+                break;
+            case "c":
+                carrots++;
+                this.textContent = "C Found a carrot! 🥕";
+                break;
+            default:
+                this.textContent = `Key: ${e.key} - Keep hopping!`;
+                score += 1;
+        }
+        
+        this.textContent += ` | Score: ${score} | Carrots: ${carrots}`;
+    });
+    
+    gameArea.addEventListener("focus", function() {
+        this.style.boxShadow = "0 0 10px #e53e3e";
+    });
+    
+    gameArea.addEventListener("blur", function() {
+        this.style.boxShadow = "none";
+        this.textContent = "Click here and press any key to play!";
+    });
+    
+    document.body.appendChild(gameArea);
+}
+
+setupKeyboardGame();
+</code></pre>
+    </section>
+
+    <section class="lesson-section section-async">
+        <h1>⏰ 13. Async/Await - Non-blocking Code</h1>
+        <p>Async programming lets your code wait for tasks to complete, like a bunny patiently waiting for carrots to grow!</p>
+
+        <div class="rabbit-tip">
+            <strong>Async Wisdom:</strong> Don't block the main thread - let tasks happen in the background!
+        </div>
+
+        <h2>⏳ Promises</h2>
+        <div class="code-label">PROMISE BASICS</div>
+        <pre><code>// Creating promises
+function findCarrots() {
+    return new Promise((resolve, reject) => {
+        console.log("Searching for carrots...");
+        setTimeout(() => {
+            const foundCarrots = Math.random() > 0.3;
+            if (foundCarrots) {
+                resolve("🥕 Found delicious carrots!");
+            } else {
+                reject("❌ No carrots found this time...");
+            }
+        }, 2000);
+    });
+}
+
+// Using promises with .then() and .catch()
+findCarrots()
+    .then(message => {
+        console.log("Success:", message);
+    })
+    .catch(error => {
+        console.log("Error:", error);
+    })
+    .finally(() => {
+        console.log("Carrot search completed!");
+    });
+
+// Multiple promises
+function bunnyTasks() {
+    const eat = new Promise(resolve => {
+        setTimeout(() => resolve("🍽️ Finished eating"), 1000);
+    });
+    
+    const play = new Promise(resolve => {
+        setTimeout(() => resolve("🎮 Finished playing"), 1500);
+    });
+    
+    const sleep = new Promise(resolve => {
+        setTimeout(() => resolve("😴 Finished sleeping"), 2000);
+    });
+    
+    Promise.all([eat, play, sleep])
+        .then(results => {
+            console.log("All tasks completed:");
+            results.forEach(task => console.log(`  - ${task}`));
+        });
+}
+
+bunnyTasks();
+</code></pre>
+
+        <h2>🚀 Async/Await</h2>
+        <div class="code-label">MODERN ASYNC</div>
+        <pre><code>// Async/await syntax
+async function bunnyAdventure() {
+    try {
+        console.log("Starting bunny adventure...");
+        
+        // Simulate async tasks
+        const foundFood = await searchForFood();
+        console.log(foundFood);
+        
+        const madeFriend = await makeNewFriend();
+        console.log(madeFriend);
+        
+        const returnedHome = await returnHome();
+        console.log(returnedHome);
+        
+        console.log("🎉 Adventure completed successfully!");
+        
+    } catch (error) {
+        console.log("Adventure failed:", error);
+    }
+}
+
+// Helper async functions
+function searchForFood() {
+    return new Promise(resolve => {
+        setTimeout(() => {
+            resolve("🥬 Found some fresh lettuce!");
+        }, 1000);
+    });
+}
+
+function makeNewFriend() {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            if (Math.random() > 0.2) {
+                resolve("🐇 Made a new bunny friend!");
+            } else {
+                reject("😞 No friends found today...");
+            }
+        }, 1500);
+    });
+}
+
+function returnHome() {
+    return new Promise(resolve => {
+        setTimeout(() => {
+            resolve("🏠 Safely returned to burrow!");
+        }, 800);
+    });
+}
+
+// Run the adventure
+bunnyAdventure();
+
+// Async function with API call example
+async function fetchBunnyData() {
+    try {
+        const response = await fetch('https://api.example.com/bunnies');
+        const data = await response.json();
+        console.log("Bunny data:", data);
+        return data;
+    } catch (error) {
+        console.log("Failed to fetch bunny data:", error);
+    }
+}
+</code></pre>
+    </section>
+
+    <!-- Section 14: ES6+ Features -->
+    <section class="lesson-section section-es6">
+        <h1>🧩 14. ES6+ Features - Modern JavaScript</h1>
+        <p>ES6+ brought powerful new features to JavaScript, making coding more efficient and fun!</p>
+
+        <h2>🎁 Destructuring & Spread</h2>
+        <div class="code-label">MODERN SYNTAX</div>
+        <pre><code>// Array destructuring
+let fruits = ["apple", "banana", "cherry"];
+let [first, second, third] = fruits;
+console.log(`First: ${first}, Second: ${second}`);
+
+// Object destructuring
+let bunny = {
+    name: "Fluffy",
+    color: "white", 
+    age: 2,
+    favoriteFood: "carrots"
+};
+
+let { name, age, ...rest } = bunny;
+console.log(`Name: ${name}, Age: ${age}`);
+console.log("Rest:", rest);
+
+// Spread operator
+let numbers = [1, 2, 3];
+let moreNumbers = [4, 5, 6];
+let allNumbers = [...numbers, ...moreNumbers];
+console.log("All numbers:", allNumbers);
+
+// Spread with objects
+let bunnyStats = { ...bunny, hops: 150, speed: "fast" };
+console.log("Bunny with stats:", bunnyStats);
+
+// Template literals
+let message = `
+    Hello ${name}!
+    You are ${age} years old.
+    Your favorite food is ${bunny.favoriteFood}.
+    
+    Today's activities:
+    ${['hopping', 'eating', 'sleeping'].map(activity => 
+        `    - ${activity}`
+    ).join('\n')}
+`;
+console.log(message);
+</code></pre>
+
+        <div class="output">
+First: apple, Second: banana<br>
+Name: Fluffy, Age: 2<br>
+Rest: {color: 'white', favoriteFood: 'carrots'}<br>
+All numbers: [1, 2, 3, 4, 5, 6]<br>
+Bunny with stats: {name: 'Fluffy', color: 'white', age: 2, favoriteFood: 'carrots', hops: 150, speed: 'fast'}<br>
+<br>
+    Hello Fluffy!<br>
+    You are 2 years old.<br>
+    Your favorite food is carrots.<br>
+    <br>
+    Today's activities:<br>
+    - hopping<br>
+    - eating<br>
+    - sleeping<br>
+        </div>
+
+        <h2>⚡ Modern Features</h2>
+        <div class="code-label">ES6+ HIGHLIGHTS</div>
+        <pre><code>// Optional chaining (?.)
+let bunny = {
+    name: "Fluffy",
+    burrow: {
+        location: "forest",
+        size: "medium"
+    }
+};
+
+console.log("Burrow location:", bunny.burrow?.location);
+console.log("Unknown property:", bunny.unknown?.property); // No error!
+
+// Nullish coalescing (??)
+let carrotCount = 0;
+let displayCount = carrotCount ?? "unknown";
+console.log(`Carrots: ${displayCount}`); // Shows 0, not "unknown"
+
+// Short circuiting with ??
+let userSettings = {
+    theme: null,
+    language: "JavaScript"
+};
+
+let theme = userSettings.theme ?? "default";
+let language = userSettings.language ?? "English";
+console.log(`Theme: ${theme}, Language: ${language}`);
+
+// Modules (export/import)
+// In bunnyUtils.js:
+export function calculateCarrotNeeds(bunnies, days) {
+    return bunnies * days * 2;
+}
+
+export const BUNNY_FACTS = [
+    "Bunnies can jump 3 feet high!",
+    "A group of bunnies is called a fluffle"
+];
+
+// In main file:
+import { calculateCarrotNeeds, BUNNY_FACTS } from './bunnyUtils.js';
+
+console.log("Carrots needed:", calculateCarrotNeeds(3, 7));
+console.log("Bunny fact:", BUNNY_FACTS[0]);
+</code></pre>
+
+        <div class="output">
+Burrow location: forest<br>
+Unknown property: undefined<br>
+Carrots: 0<br>
+Theme: default, Language: JavaScript<br>
+Carrots needed: 42<br>
+Bunny fact: Bunnies can jump 3 feet high!
+        </div>
+    </section>
+
+    <!-- Section 15: Error Handling -->
+    <section class="lesson-section section-errors">
+        <h1>🚨 15. Error Handling - Graceful Failures</h1>
+        <p>Even the best bunnies stumble sometimes. Error handling helps your programs recover gracefully from mistakes!</p>
+
+        <div class="rabbit-tip">
+            <strong>Smart Coding:</strong> Always anticipate potential errors and handle them proactively.
+        </div>
+
+        <h2>🛡️ Robust Error Handling</h2>
+        <div class="code-label">SAFE CODE EXECUTION</div>
+        <pre><code>// Basic try-catch
+function safeDivision(numerator, denominator) {
+    try {
+        if (denominator === 0) {
+            throw new Error("Division by zero is not allowed!");
+        }
+        if (typeof numerator !== 'number' || typeof denominator !== 'number') {
+            throw new TypeError("Both arguments must be numbers!");
+        }
+        
+        let result = numerator / denominator;
+        console.log(`✅ Result: ${result}`);
+        return result;
+        
+    } catch (error) {
+        console.log(`❌ Error: ${error.message}`);
+        return null;
+    } finally {
+        console.log("🔧 Division operation completed");
+    }
+}
+
+// Test the function
+safeDivision(10, 2);
+safeDivision(10, 0);
+safeDivision("10", 2);
+
+// Handling multiple error types
+function processBunnyData(bunny) {
+    try {
+        if (!bunny) {
+            throw new Error("No bunny data provided!");
+        }
+        
+        if (!bunny.name) {
+            throw new Error("Bunny must have a name!");
+        }
+        
+        if (bunny.age < 0) {
+            throw new RangeError("Age cannot be negative!");
+        }
+        
+        console.log(`Processing bunny: ${bunny.name}`);
+        return `Bunny ${bunny.name} processed successfully!`;
+        
+    } catch (error) {
+        if (error instanceof TypeError) {
+            console.log("Type error:", error.message);
+        } else if (error instanceof RangeError) {
+            console.log("Range error:", error.message);
+        } else {
+            console.log("General error:", error.message);
+        }
+        return null;
+    }
+}
+
+// Test error handling
+processBunnyData(null);
+processBunnyData({});
+processBunnyData({ name: "Fluffy", age: -1 });
+processBunnyData({ name: "Spot", age: 2 });
+</code></pre>
+
+        <div class="output">
+✅ Result: 5<br>
+🔧 Division operation completed<br>
+❌ Error: Division by zero is not allowed!<br>
+🔧 Division operation completed<br>
+❌ Error: Both arguments must be numbers!<br>
+🔧 Division operation completed<br>
+❌ Error: No bunny data provided!<br>
+❌ Error: Bunny must have a name!<br>
+❌ Error: Age cannot be negative!<br>
+Processing bunny: Spot<br>
+        </div>
+
+        <h2>🎯 Custom Errors</h2>
+        <div class="code-label">USER-DEFINED ERRORS</div>
+        <pre><code>class BunnyError extends Error {
+    constructor(message, carrotCount = 0) {
+        super(`🐰 ${message} (Carrots: ${carrotCount})`);
+        this.name = "BunnyError";
+        this.carrotCount = carrotCount;
+        this.timestamp = new Date().toISOString();
+    }
+    
+    logDetails() {
+        console.log(`
+        Error: ${this.name}
+        Message: ${this.message}
+        Carrots: ${this.carrotCount}
+        Time: ${this.timestamp}
+        `);
+    }
+}
+
+class HungryBunnyError extends BunnyError {
+    constructor(carrotCount) {
+        super("Bunny is too hungry!", carrotCount);
+        this.name = "HungryBunnyError";
+    }
+}
+
+function feedBunny(carrots) {
+    try {
+        if (carrots < 0) {
+            throw new BunnyError("Negative carrots? Really?", carrots);
+        } else if (carrots === 0) {
+            throw new HungryBunnyError(carrots);
+        } else if (carrots > 50) {
+            throw new BunnyError("Too many carrots!", carrots);
+        } else {
+            console.log(`🍽️ Bunny happily eats ${carrots} carrots!`);
+            return true;
+        }
+    } catch (error) {
+        if (error instanceof BunnyError) {
+            error.logDetails();
+        } else {
+            console.log("Unexpected error:", error);
+        }
+        return false;
+    }
+}
+
+// Test custom errors
+console.log("Testing bunny feeding:");
+feedBunny(25);
+feedBunny(-5);
+feedBunny(0);
+feedBunny(75);
+</code></pre>
+
+        <div class="output">
+Testing bunny feeding:<br>
+🍽️ Bunny happily eats 25 carrots!<br>
+<br>
+        Error: BunnyError<br>
+        Message: 🐰 Negative carrots? Really? (Carrots: -5)<br>
+        Carrots: -5<br>
+        Time: 2024-01-15T14:30:25.123Z<br>
+        <br>
+        Error: HungryBunnyError<br>
+        Message: 🐰 Bunny is too hungry! (Carrots: 0)<br>
+        Carrots: 0<br>
+        Time: 2024-01-15T14:30:25.124Z<br>
+        <br>
+        Error: BunnyError<br>
+        Message: 🐰 Too many carrots! (Carrots: 75)<br>
+        Carrots: 75<br>
+        Time: 2024-01-15T14:30:25.125Z<br>
+        <br>
+        </div>
+
+        <div class="rabbit-tip">
+            <strong>Final Wisdom:</strong> Good programmers don't write perfect code; they write code that handles imperfections gracefully!
+        </div>
+    </section>
+</main>
+<script>
+// Get the hamburger menu and sidebar
+const menuIcon = document.getElementById('menu-icon');
+const sidebar = document.getElementById('sidebar');
+
+// When hamburger is clicked, toggle (show/hide) sidebar
+menuIcon.addEventListener('click', function() {
+    sidebar.classList.toggle('active');
+});
+
+// When clicking on any menu item, close sidebar on mobile
+document.querySelectorAll('.toc-link').forEach(item => {
+    item.addEventListener('click', function() {
+        if (window.innerWidth < 1025) { // If screen is mobile size
+            sidebar.classList.remove('active');
+        }
+    });
+});
+</script>
+</body>
+</html>

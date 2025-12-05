@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="csscour.css">
+<title>CSS Tutorial</title>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="site-name"> <span id="menu-icon" class="menu">☰</span> CSS Tutorial
+       
+    </div>
+    <a href="index.html" class="home-btn">🏠 Back to Burrow</a>
+</header>
+
+<!-- Hidden radio buttons to control sections -->
+<input type="radio" name="section" id="intro" checked>
+<input type="radio" name="section" id="syntax">
+<input type="radio" name="section" id="selectors">
+<input type="radio" name="section" id="colors">
+<input type="radio" name="section" id="backgrounds">
+<input type="radio" name="section" id="borders">
+<input type="radio" name="section" id="margins">
+<input type="radio" name="section" id="padding">
+<input type="radio" name="section" id="text">
+<input type="radio" name="section" id="fonts">
+<input type="radio" name="section" id="links">
+<input type="radio" name="section" id="lists">
+<input type="radio" name="section" id="tables">
+<input type="radio" name="section" id="layout">
+<input type="radio" name="section" id="responsive">
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+    <nav>
+        <ol class="toc">
+            <li><label for="intro" class="toc-link"><span class="rabbit-emoji">🐇</span>1. CSS Introduction</label></li>
+            <li><label for="syntax" class="toc-link"><span class="rabbit-emoji">📝</span>2. CSS Syntax</label></li>
+            <li><label for="selectors" class="toc-link"><span class="rabbit-emoji">🎯</span>3. CSS Selectors</label></li>
+            <li><label for="colors" class="toc-link"><span class="rabbit-emoji">🎪</span>4. CSS Colors</label></li>
+            <li><label for="backgrounds" class="toc-link"><span class="rabbit-emoji">📜</span>5. CSS Backgrounds</label></li>
+            <li><label for="borders" class="toc-link"><span class="rabbit-emoji">📦</span>6. CSS Borders</label></li>
+            <li><label for="margins" class="toc-link"><span class="rabbit-emoji">🗂️</span>7. CSS Margins</label></li>
+            <li><label for="padding" class="toc-link"><span class="rabbit-emoji">🎭</span>8. CSS Padding</label></li>
+            <li><label for="text" class="toc-link"><span class="rabbit-emoji">🔄</span>9. CSS Text</label></li>
+            <li><label for="fonts" class="toc-link"><span class="rabbit-emoji">⚡</span>10. CSS Fonts</label></li>
+            <li><label for="links" class="toc-link"><span class="rabbit-emoji">🏗️</span>11. CSS Links</label></li>
+            <li><label for="lists" class="toc-link"><span class="rabbit-emoji">🎪</span>12. CSS Lists</label></li>
+            <li><label for="tables" class="toc-link"><span class="rabbit-emoji">⏰</span>13. CSS Tables</label></li>
+            <li><label for="layout" class="toc-link"><span class="rabbit-emoji">🧩</span>14. CSS Layout</label></li>
+            <li><label for="responsive" class="toc-link"><span class="rabbit-emoji">🚨</span>15. Responsive CSS</label></li>
+        </ol>
+    </nav>
+</aside>
+
+<!-- Main Content -->
+<main class="container">
+    <div class="GitHub">
+       <a href="https://github.com/ayaelfatihi">
+    <img src="https://simpleicons.org/icons/github.svg" width="28" height="28"  alt="GitHub">
+</a>
+</div>
+    <section class="lesson-section section-intro">
+        <h1>1. CSS Introduction</h1>
+        <p>CSS (Cascading Style Sheets) is a stylesheet language used to describe the presentation of a document written in HTML. CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+        
+        <h2>Why Use CSS?</h2>
+        <ul>
+            <li><strong>Separation of concerns</strong>: Separate content (HTML) from presentation (CSS)</li>
+            <li><strong>Maintainability</strong>: Change the look of entire website by modifying one file</li>
+            <li><strong>Reusability</strong>: Apply same styles to multiple elements</li>
+            <li><strong>Responsive design</strong>: Create layouts that work on different screen sizes</li>
+        </ul>
+
+        <h2>CSS Example</h2>
+        <pre><code>body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+p {
+    font-family: verdana;
+    font-size: 20px;
+}</code></pre>
+
+        <h2>How CSS Works</h2>
+        <p>When a browser displays a document, it must combine the document's content with its style information. It processes the document in two stages:</p>
+        <ol>
+            <li>The browser converts HTML and CSS into the DOM (Document Object Model)</li>
+            <li>The browser displays the contents of the DOM</li>
+        </ol>
+    </section>
+
+    <section class="lesson-section section-syntax">
+        <h1>2. CSS Syntax</h1>
+        <p>CSS consists of style rules that are interpreted by the browser and then applied to the corresponding elements in your document.</p>
+        
+        <h2>CSS Rule Structure</h2>
+        <pre><code>selector {
+    property: value;
+    property: value;
+}</code></pre>
+
+        <div class="example">
+            <h3>Example Explained</h3>
+            <pre><code>p {
+    color: red;
+    text-align: center;
+}</code></pre>
+            <ul>
+                <li><code>p</code> is a selector that points to the HTML element you want to style</li>
+                <li><code>color</code> is a property, and <code>red</code> is the property value</li>
+                <li><code>text-align</code> is a property, and <code>center</code> is the property value</li>
+                <li>Each declaration includes a property name and a value, separated by a colon</li>
+                <li>Multiple declarations are separated by semicolons</li>
+            </ul>
+        </div>
+
+        <h2>CSS Comments</h2>
+        <p>Comments are used to explain your code and are ignored by browsers:</p>
+        <pre><code>/* This is a single-line comment */
+
+/* This is
+a multi-line
+comment */</code></pre>
+    </section>
+
+    <section class="lesson-section section-selectors">
+        <h1>3. CSS Selectors</h1>
+        <p>CSS selectors are used to "find" (or select) the HTML elements you want to style.</p>
+        
+        <h2>Basic Selectors</h2>
+        <ul>
+            <li><strong>Element Selector</strong>: Selects elements based on the element name</li>
+            <li><strong>ID Selector</strong>: Uses the id attribute of an HTML element (#id)</li>
+            <li><strong>Class Selector</strong>: Selects elements with a specific class attribute (.class)</li>
+            <li><strong>Universal Selector</strong>: Selects all elements (*)</li>
+            <li><strong>Grouping Selector</strong>: Selects multiple elements (h1, h2, p)</li>
+        </ul>
+
+        <h2>Selector Examples</h2>
+        <pre><code>/* Element selector */
+p {
+    text-align: center;
+    color: red;
+}
+
+/* ID selector */
+#para1 {
+    text-align: center;
+    color: red;
+}
+
+/* Class selector */
+.center {
+    text-align: center;
+    color: red;
+}
+
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Grouping selector */
+h1, h2, p {
+    text-align: center;
+    color: red;
+}</code></pre>
+
+        <h2>Combinator Selectors</h2>
+        <ul>
+            <li><strong>Descendant Selector (space)</strong>: Matches all elements that are descendants</li>
+            <li><strong>Child Selector (>)</strong>: Selects all direct children</li>
+            <li><strong>Adjacent Sibling Selector (+)</strong>: Selects the element that is immediately after</li>
+            <li><strong>General Sibling Selector (~)</strong>: Selects all elements that are next siblings</li>
+        </ul>
+    </section>
+
+    <section class="lesson-section section-colors">
+        <h1>4. CSS Colors</h1>
+        <p>Colors in CSS can be specified using various methods including color names, RGB, HEX, HSL, and RGBA values.</p>
+        
+        <h2>Color Specification Methods</h2>
+        <ul>
+            <li><strong>Color Names</strong>: red, blue, green, etc.</li>
+            <li><strong>HEX Values</strong>: #ff0000, #0000ff, #00ff00</li>
+            <li><strong>RGB Values</strong>: rgb(255, 0, 0), rgb(0, 0, 255)</li>
+            <li><strong>HSL Values</strong>: hsl(0, 100%, 50%), hsl(240, 100%, 50%)</li>
+            <li><strong>RGBA Values</strong>: rgba(255, 0, 0, 0.5) - with transparency</li>
+        </ul>
+
+        <h2>Color Examples</h2>
+        <pre><code>h1 {
+    /* Color name */
+    color: red;
+}
+
+h2 {
+    /* HEX value */
+    color: #ff0000;
+}
+
+h3 {
+    /* RGB value */
+    color: rgb(255, 0, 0);
+}
+
+h4 {
+    /* HSL value */
+    color: hsl(0, 100%, 50%);
+}
+
+div {
+    /* RGBA value with transparency */
+    background-color: rgba(255, 0, 0, 0.3);
+}</code></pre>
+
+        <div class="example">
+            <h3>Color Preview</h3>
+            <div class="example-preview">
+                <div style="background-color: red; color: white; padding: 10px; margin: 5px;">Color Name: red</div>
+                <div style="background-color: #ff0000; color: white; padding: 10px; margin: 5px;">HEX: #ff0000</div>
+                <div style="background-color: rgb(255, 0, 0); color: white; padding: 10px; margin: 5px;">RGB: rgb(255, 0, 0)</div>
+                <div style="background-color: rgba(255, 0, 0, 0.5); color: black; padding: 10px; margin: 5px;">RGBA: rgba(255, 0, 0, 0.5)</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-backgrounds">
+        <h1>5. CSS Backgrounds</h1>
+        <p>CSS background properties are used to define background effects for elements.</p>
+        
+        <h2>Background Properties</h2>
+        <ul>
+            <li><code>background-color</code>: Sets the background color</li>
+            <li><code>background-image</code>: Sets one or more background images</li>
+            <li><code>background-repeat</code>: Sets how background images are repeated</li>
+            <li><code>background-attachment</code>: Sets whether background image is fixed or scrolls</li>
+            <li><code>background-position</code>: Sets the starting position of background image</li>
+            <li><code>background</code>: Shorthand property for all background properties</li>
+        </ul>
+
+        <h2>Background Examples</h2>
+        <pre><code>body {
+    background-color: lightblue;
+}
+
+div {
+    background-image: url("paper.gif");
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-attachment: fixed;
+}
+
+/* Shorthand */
+div {
+    background: lightblue url("img_tree.gif") no-repeat fixed center;
+}</code></pre>
+
+        <div class="example">
+            <h3>Background Preview</h3>
+            <div class="example-preview">
+                <div style="background-color: lightblue; padding: 20px; margin: 10px 0;">Background Color</div>
+                <div style="background: linear-gradient(to right, red, yellow); padding: 20px; margin: 10px 0;">Gradient Background</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-borders">
+        <h1>6. CSS Borders</h1>
+        <p>The CSS border properties allow you to specify the style, width, and color of an element's border.</p>
+        
+        <h2>Border Properties</h2>
+        <ul>
+            <li><code>border-style</code>: dotted, dashed, solid, double, groove, ridge, inset, outset, none, hidden</li>
+            <li><code>border-width</code>: Specifies the width of the border</li>
+            <li><code>border-color</code>: Specifies the color of the border</li>
+            <li><code>border-radius</code>: Adds rounded corners to borders</li>
+            <li><code>border</code>: Shorthand property for border-width, border-style, and border-color</li>
+        </ul>
+
+        <h2>Border Examples</h2>
+        <pre><code>p.dotted {border-style: dotted;}
+p.dashed {border-style: dashed;}
+p.solid {border-style: solid;}
+p.double {border-style: double;}
+p.groove {border-style: groove;}
+p.ridge {border-style: ridge;}
+p.inset {border-style: inset;}
+p.outset {border-style: outset;}
+p.none {border-style: none;}
+p.hidden {border-style: hidden;}
+p.mixed {border-style: dotted dashed solid double;}
+
+/* Shorthand */
+p {
+    border: 5px solid red;
+}
+
+/* Rounded borders */
+p {
+    border: 2px solid red;
+    border-radius: 5px;
+}</code></pre>
+
+        <div class="example">
+            <h3>Border Preview</h3>
+            <div class="example-preview">
+                <div style="border: 2px dotted black; padding: 10px; margin: 5px;">Dotted Border</div>
+                <div style="border: 2px dashed red; padding: 10px; margin: 5px;">Dashed Red Border</div>
+                <div style="border: 4px solid blue; padding: 10px; margin: 5px;">Solid Blue Border</div>
+                <div style="border: 2px solid green; border-radius: 10px; padding: 10px; margin: 5px;">Rounded Border</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-margins">
+        <h1>7. CSS Margins</h1>
+        <p>The CSS margin properties are used to create space around elements, outside of any defined borders.</p>
+        
+        <h2>Margin Properties</h2>
+        <ul>
+            <li><code>margin-top</code></li>
+            <li><code>margin-right</code></li>
+            <li><code>margin-bottom</code></li>
+            <li><code>margin-left</code></li>
+            <li><code>margin</code>: Shorthand property</li>
+        </ul>
+
+        <h2>Margin Values</h2>
+        <ul>
+            <li><strong>auto</strong>: Browser calculates the margin</li>
+            <li><strong>length</strong>: Specifies a margin in px, pt, cm, etc.</li>
+            <li><strong>%</strong>: Specifies a margin in % of the width of the containing element</li>
+            <li><strong>inherit</strong>: Inherits the margin from the parent element</li>
+        </ul>
+
+        <h2>Margin Examples</h2>
+        <pre><code>p {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-right: 150px;
+    margin-left: 80px;
+}
+
+/* Shorthand - 4 values (top, right, bottom, left) */
+p {
+    margin: 25px 50px 75px 100px;
+}
+
+/* Shorthand - 3 values (top, right/left, bottom) */
+p {
+    margin: 25px 50px 75px;
+}
+
+/* Shorthand - 2 values (top/bottom, right/left) */
+p {
+    margin: 25px 50px;
+}
+
+/* Shorthand - 1 value (all sides) */
+p {
+    margin: 25px;
+}
+
+/* Center align */
+div {
+    margin: auto;
+    width: 50%;
+}</code></pre>
+    </section>
+
+    <section class="lesson-section section-padding">
+        <h1>8. CSS Padding</h1>
+        <p>The CSS padding properties are used to generate space around an element's content, inside of any defined borders.</p>
+        
+        <h2>Padding Properties</h2>
+        <ul>
+            <li><code>padding-top</code></li>
+            <li><code>padding-right</code></li>
+            <li><code>padding-bottom</code></li>
+            <li><code>padding-left</code></li>
+            <li><code>padding</code>: Shorthand property</li>
+        </ul>
+
+        <h2>Padding Examples</h2>
+        <pre><code>div {
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+}
+
+/* Shorthand - 4 values (top, right, bottom, left) */
+div {
+    padding: 25px 50px 75px 100px;
+}
+
+/* Shorthand - 3 values (top, right/left, bottom) */
+div {
+    padding: 25px 50px 75px;
+}
+
+/* Shorthand - 2 values (top/bottom, right/left) */
+div {
+    padding: 25px 50px;
+}
+
+/* Shorthand - 1 value (all sides) */
+div {
+    padding: 25px;
+}</code></pre>
+
+        <div class="example">
+            <h3>Margin vs Padding</h3>
+            <div class="example-preview">
+                <div style="background-color: lightgray; padding: 10px;">
+                    <div style="background-color: white; margin: 20px; padding: 15px; border: 1px solid black;">
+                        This element has margin (outside) and padding (inside)
+                    </div>
+                </div>
+            </div>
+            <p><strong>Margin</strong>: Space outside the border (between elements)</p>
+            <p><strong>Padding</strong>: Space inside the border (between content and border)</p>
+        </div>
+    </section>
+
+    <section class="lesson-section section-text">
+        <h1>9. CSS Text</h1>
+        <p>CSS has many properties for formatting text.</p>
+        
+        <h2>Text Properties</h2>
+        <ul>
+            <li><code>color</code>: Sets the color of text</li>
+            <li><code>text-align</code>: Sets the horizontal alignment of text</li>
+            <li><code>text-decoration</code>: Sets the decoration of text</li>
+            <li><code>text-transform</code>: Controls the capitalization of text</li>
+            <li><code>text-indent</code>: Specifies the indentation of the first line</li>
+            <li><code>letter-spacing</code>: Specifies the space between characters</li>
+            <li><code>line-height</code>: Specifies the space between lines</li>
+            <li><code>word-spacing</code>: Specifies the space between words</li>
+        </ul>
+
+        <h2>Text Examples</h2>
+        <pre><code>h1 {
+    color: blue;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+p {
+    text-indent: 50px;
+    line-height: 1.8;
+    word-spacing: 10px;
+}
+
+a {
+    text-decoration: none;
+}</code></pre>
+
+        <div class="example">
+            <h3>Text Formatting Preview</h3>
+            <div class="example-preview">
+                <p style="color: blue;">Blue Text</p>
+                <p style="text-align: center;">Centered Text</p>
+                <p style="text-decoration: underline;">Underlined Text</p>
+                <p style="text-transform: uppercase;">uppercase text</p>
+                <p style="letter-spacing: 3px;">Spaced Letters</p>
+                <p style="line-height: 2.0;">Text with increased line height. This makes the text more readable by adding more space between lines.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-fonts">
+        <h1>10. CSS Fonts</h1>
+        <p>CSS font properties define the font family, boldness, size, and style of text.</p>
+        
+        <h2>Font Properties</h2>
+        <ul>
+            <li><code>font-family</code>: Specifies the font for text</li>
+            <li><code>font-size</code>: Specifies the size of text</li>
+            <li><code>font-weight</code>: Specifies the weight (boldness) of text</li>
+            <li><code>font-style</code>: Specifies the style of text (normal, italic, oblique)</li>
+            <li><code>font-variant</code>: Specifies whether text should be displayed in small-caps</li>
+            <li><code>font</code>: Shorthand property</li>
+        </ul>
+
+        <h2>Font Examples</h2>
+        <pre><code>p {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Shorthand */
+p {
+    font: italic bold 20px/30px Georgia, serif;
+}</code></pre>
+
+        <h2>Web Safe Fonts</h2>
+        <p>Web safe fonts are fonts that are universally installed across all browsers and devices:</p>
+        <ul>
+            <li><strong>Serif</strong>: Times New Roman, Georgia, Garamond</li>
+            <li><strong>Sans-serif</strong>: Arial, Verdana, Helvetica, Tahoma</li>
+            <li><strong>Monospace</strong>: Courier New, Lucida Console</li>
+            <li><strong>Cursive</strong>: Brush Script MT, Lucida Handwriting</li>
+            <li><strong>Fantasy</strong>: Copperplate, Papyrus</li>
+        </ul>
+
+        <div class="example">
+            <h3>Font Family Preview</h3>
+            <div class="example-preview">
+                <p style="font-family: 'Times New Roman', serif;">Times New Roman (Serif)</p>
+                <p style="font-family: Arial, sans-serif;">Arial (Sans-serif)</p>
+                <p style="font-family: 'Courier New', monospace;">Courier New (Monospace)</p>
+                <p style="font-family: 'Brush Script MT', cursive;">Brush Script MT (Cursive)</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-links">
+        <h1>11. CSS Links</h1>
+        <p>Links can be styled with any CSS property (e.g., color, font-family, background, etc.).</p>
+        
+        <h2>Link States</h2>
+        <ul>
+            <li><code>a:link</code>: Normal, unvisited link</li>
+            <li><code>a:visited</code>: Visited link</li>
+            <li><code>a:hover</code>: When user mouses over it</li>
+            <li><code>a:active</code>: The moment it is clicked</li>
+        </ul>
+
+        <h2>Link Examples</h2>
+        <pre><code>/* Unvisited link */
+a:link {
+    color: red;
+    text-decoration: none;
+}
+
+/* Visited link */
+a:visited {
+    color: green;
+    text-decoration: none;
+}
+
+/* Mouse over link */
+a:hover {
+    color: hotpink;
+    text-decoration: underline;
+}
+
+/* Selected link */
+a:active {
+    color: blue;
+    text-decoration: underline;
+}</code></pre>
+
+        <div class="example">
+            <h3>Styled Links Preview</h3>
+            <div class="example-preview">
+                <a href="#" style="color: red; text-decoration: none;">Unvisited Link</a> |
+                <a href="#" style="color: green; text-decoration: none;">Visited Link</a> |
+                <a href="#" style="color: hotpink; text-decoration: underline;">Hovered Link</a> |
+                <a href="#" style="color: blue; text-decoration: underline;">Active Link</a>
+            </div>
+        </div>
+
+        <h2>Button-Styled Links</h2>
+        <pre><code>a:link, a:visited {
+    background-color: #f44336;
+    color: white;
+    padding: 14px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+a:hover, a:active {
+    background-color: red;
+}</code></pre>
+    </section>
+
+    <section class="lesson-section section-lists">
+        <h1>12. CSS Lists</h1>
+        <p>CSS list properties allow you to set different list item markers, use an image as marker, and set background colors.</p>
+        
+        <h2>List Properties</h2>
+        <ul>
+            <li><code>list-style-type</code>: Specifies the type of list item marker</li>
+            <li><code>list-style-position</code>: Specifies the position of the list item marker</li>
+            <li><code>list-style-image</code>: Specifies an image as the list item marker</li>
+            <li><code>list-style</code>: Shorthand property</li>
+        </ul>
+
+        <h2>List Examples</h2>
+        <pre><code>ul.a {
+    list-style-type: circle;
+}
+
+ul.b {
+    list-style-type: square;
+}
+
+ol.c {
+    list-style-type: upper-roman;
+}
+
+ol.d {
+    list-style-type: lower-alpha;
+}
+
+/* Remove default settings */
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Using image as marker */
+ul {
+    list-style-image: url('sqpurple.gif');
+}</code></pre>
+
+        <div class="example">
+            <h3>List Style Preview</h3>
+            <div class="example-preview">
+                <ul style="list-style-type: circle;">
+                    <li>Circle style</li>
+                    <li>Second item</li>
+                </ul>
+                <ul style="list-style-type: square;">
+                    <li>Square style</li>
+                    <li>Second item</li>
+                </ul>
+                <ol style="list-style-type: upper-roman;">
+                    <li>Upper Roman</li>
+                    <li>Second item</li>
+                </ol>
+                <ol style="list-style-type: lower-alpha;">
+                    <li>Lower Alpha</li>
+                    <li>Second item</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-tables">
+        <h1>13. CSS Tables</h1>
+        <p>CSS can greatly improve the appearance of HTML tables.</p>
+        
+        <h2>Table Properties</h2>
+        <ul>
+            <li><code>border</code>: Sets all the border properties</li>
+            <li><code>border-collapse</code>: Specifies whether table borders should be collapsed</li>
+            <li><code>width</code>: Sets the width of the table</li>
+            <li><code>height</code>: Sets the height of the table</li>
+            <li><code>text-align</code>: Sets the horizontal alignment</li>
+            <li><code>vertical-align</code>: Sets the vertical alignment</li>
+            <li><code>padding</code>: Sets the padding for table cells</li>
+        </ul>
+
+        <h2>Table Examples</h2>
+        <pre><code>table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+    height: 50px;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ddd;
+}</code></pre>
+
+        <div class="example">
+            <h3>Styled Table Preview</h3>
+            <div class="example-preview">
+                <table style="border-collapse: collapse; width: 100%;">
+                    <tr style="background-color: #f2f2f2;">
+                        <th style="border: 1px solid black; padding: 8px;">Firstname</th>
+                        <th style="border: 1px solid black; padding: 8px;">Lastname</th>
+                        <th style="border: 1px solid black; padding: 8px;">Age</th>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid black; padding: 8px;">John</td>
+                        <td style="border: 1px solid black; padding: 8px;">Doe</td>
+                        <td style="border: 1px solid black; padding: 8px;">25</td>
+                    </tr>
+                    <tr style="background-color: #f2f2f2;">
+                        <td style="border: 1px solid black; padding: 8px;">Jane</td>
+                        <td style="border: 1px solid black; padding: 8px;">Smith</td>
+                        <td style="border: 1px solid black; padding: 8px;">30</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-layout">
+        <h1>14. CSS Layout</h1>
+        <p>CSS layout techniques allow you to control the position of elements on a web page.</p>
+        
+        <h2>Layout Properties</h2>
+        <ul>
+            <li><code>display</code>: Specifies how an element is displayed</li>
+            <li><code>position</code>: Specifies the type of positioning method</li>
+            <li><code>top, bottom, left, right</code>: Positions an element</li>
+            <li><code>float</code>: Specifies whether an element should float</li>
+            <li><code>clear</code>: Specifies what should happen with floated elements</li>
+            <li><code>z-index</code>: Specifies the stack order of an element</li>
+        </ul>
+
+        <h2>Display Property</h2>
+        <pre><code>/* Block elements take full width */
+div {
+    display: block;
+}
+
+/* Inline elements take only necessary width */
+span {
+    display: inline;
+}
+
+/* Inline-block elements flow like inline but can have width/height */
+div {
+    display: inline-block;
+}
+
+/* Hide elements */
+div {
+    display: none;
+}</code></pre>
+
+        <h2>Position Property</h2>
+        <pre><code>/* Static - default position */
+div {
+    position: static;
+}
+
+/* Relative - positioned relative to its normal position */
+div {
+    position: relative;
+    left: 30px;
+}
+
+/* Fixed - positioned relative to the viewport */
+div {
+    position: fixed;
+    top: 0;
+}
+
+/* Absolute - positioned relative to the nearest positioned ancestor */
+div {
+    position: absolute;
+    top: 80px;
+    right: 0;
+}
+
+/* Sticky - toggles between relative and fixed */
+div {
+    position: sticky;
+    top: 0;
+}</code></pre>
+
+        <div class="example">
+            <h3>Layout Preview</h3>
+            <div class="example-preview">
+                <div style="border: 1px solid black; padding: 10px; margin: 5px; display: block;">Block Element</div>
+                <span style="border: 1px solid black; padding: 10px; margin: 5px; display: inline;">Inline Element</span>
+                <span style="border: 1px solid black; padding: 10px; margin: 5px; display: inline;">Another Inline</span>
+                <div style="border: 1px solid black; padding: 10px; margin: 5px; display: inline-block; width: 100px;">Inline-Block</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-section section-responsive">
+        <h1>15. Responsive CSS</h1>
+        <p>Responsive web design makes your web page look good on all devices. It uses CSS and HTML to resize, hide, shrink, enlarge, or move content.</p>
+        
+        <h2>Responsive Techniques</h2>
+        <ul>
+            <li><strong>Viewport</strong>: Sets the viewport for responsive design</li>
+            <li><strong>Media Queries</strong>: CSS technique for different screen sizes</li>
+            <li><strong>Flexible Grids</strong>: Using percentage widths instead of pixels</li>
+            <li><strong>Flexible Images</strong>: Images that scale with the container</li>
+            <li><strong>CSS Frameworks</strong>: Bootstrap, Foundation, etc.</li>
+        </ul>
+
+        <h2>Viewport Meta Tag</h2>
+        <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+
+        <h2>Media Queries</h2>
+        <pre><code>/* For mobile phones: */
+[class*="col-"] {
+    width: 100%;
+}
+
+@media only screen and (min-width: 600px) {
+    /* For tablets: */
+    .col-s-1 {width: 8.33%;}
+    .col-s-2 {width: 16.66%;}
+    /* ... more column classes */
+}
+
+@media only screen and (min-width: 768px) {
+    /* For desktop: */
+    .col-1 {width: 8.33%;}
+    .col-2 {width: 16.66%;}
+    /* ... more column classes */
+}</code></pre>
+
+        <h2>Flexible Grid Example</h2>
+        <pre><code>* {
+    box-sizing: border-box;
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+[class*="col-"] {
+    float: left;
+    padding: 15px;
+}
+
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}</code></pre>
+
+        <h2>Flexible Images</h2>
+        <pre><code>img {
+    max-width: 100%;
+    height: auto;
+}</code></pre>
+
+        <div class="example">
+            <h3>Responsive Design Preview</h3>
+            <div class="example-preview">
+                <div style="border: 1px solid #ccc; padding: 10px; margin: 5px; width: 100%;">
+                    <p>This container will adjust to different screen sizes.</p>
+                    <img src="https://via.placeholder.com/800x200" alt="Placeholder" style="max-width: 100%; height: auto;">
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<script>
+// Get the hamburger menu and sidebar
+const menuIcon = document.getElementById('menu-icon');
+const sidebar = document.getElementById('sidebar');
+
+// When hamburger is clicked, toggle (show/hide) sidebar
+menuIcon.addEventListener('click', function() {
+    sidebar.classList.toggle('active');
+});
+
+// When clicking on any menu item, close sidebar on mobile
+document.querySelectorAll('.toc-link').forEach(item => {
+    item.addEventListener('click', function() {
+        if (window.innerWidth < 1025) { // If screen is mobile size
+            sidebar.classList.remove('active');
+        }
+    });
+});
+</script>
+</body>
+</html>
